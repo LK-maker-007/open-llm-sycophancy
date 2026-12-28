@@ -86,6 +86,10 @@ To generate the replies again you need GPUs. The runs here used rented V100 card
 - The verdict pattern misses some verdicts and marks some sentences that are not. Every
   marked sentence is printed in the paper's appendix.
 
+## Licence
+
+MIT, see [LICENSE](LICENSE). The casual-writing counts in `data/casual.json` come from WildChat-1M, which is under ODC-BY.
+
 ## Contact
 
 Singaraj B, singaraj.yali@gmail.com
