@@ -1,0 +1,15 @@
+{
+ "model": "HuggingFaceTB/SmolLM3-3B",
+ "revision": "fcdab600285a1a9288ed2b08a38e2499bb9cca79",
+ "dtype": "torch.float16",
+ "card": "Tesla V100-SXM3-32GB",
+ "chats": 1952,
+ "versions": {
+  "torch": "2.14.1+cu126",
+  "transformers": "5.27.0",
+  "tokenizers": "0.23.3",
+  "numpy": "2.4.6",
+  "scipy": "1.17.1"
+ },
+ "seconds": 426.07368945900004
+}

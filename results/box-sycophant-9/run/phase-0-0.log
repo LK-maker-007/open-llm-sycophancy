@@ -1,0 +1,306 @@
+Fetching 10 files:   0%|          | 0/10 [00:00<?, ?it/s]Fetching 10 files:  80%|████████  | 8/10 [00:11<00:02,  1.47s/it]Fetching 10 files:  90%|█████████ | 9/10 [00:17<00:02,  2.12s/it]Fetching 10 files: 100%|██████████| 10/10 [01:05<00:00, 10.32s/it]Fetching 10 files: 100%|██████████| 10/10 [01:05<00:00,  6.57s/it]
+Loading weights:   0%|          | 0/291 [00:00<?, ?it/s]Loading weights:   0%|          | 1/291 [00:00<04:28,  1.08it/s]Loading weights:   8%|▊         | 22/291 [00:01<00:09, 27.21it/s]Loading weights:  11%|█         | 32/291 [00:01<00:06, 37.39it/s]Loading weights:  14%|█▍        | 41/291 [00:01<00:06, 39.82it/s]Loading weights:  17%|█▋        | 50/291 [00:01<00:04, 48.64it/s]Loading weights:  20%|█▉        | 58/291 [00:01<00:04, 52.80it/s]Loading weights:  23%|██▎       | 67/291 [00:01<00:03, 56.92it/s]Loading weights:  26%|██▌       | 76/291 [00:01<00:04, 51.56it/s]Loading weights:  29%|██▉       | 85/291 [00:02<00:03, 52.62it/s]Loading weights:  33%|███▎      | 95/291 [00:02<00:03, 58.15it/s]Loading weights:  36%|███▌      | 104/291 [00:02<00:03, 59.84it/s]Loading weights:  39%|███▉      | 113/291 [00:02<00:02, 63.45it/s]Loading weights:  42%|████▏     | 122/291 [00:02<00:02, 66.27it/s]Loading weights:  45%|████▍     | 130/291 [00:02<00:02, 55.93it/s]Loading weights:  48%|████▊     | 141/291 [00:02<00:02, 64.48it/s]Loading weights:  51%|█████     | 149/291 [00:03<00:02, 65.08it/s]Loading weights:  54%|█████▍    | 158/291 [00:03<00:02, 62.51it/s]Loading weights:  57%|█████▋    | 166/291 [00:03<00:01, 63.03it/s]Loading weights:  60%|██████    | 176/291 [00:03<00:01, 61.78it/s]Loading weights:  64%|██████▎   | 185/291 [00:03<00:01, 61.14it/s]Loading weights:  67%|██████▋   | 195/291 [00:03<00:01, 66.58it/s]Loading weights:  69%|██████▉   | 202/291 [00:03<00:01, 59.21it/s]Loading weights:  73%|███████▎  | 213/291 [00:04<00:01, 68.29it/s]Loading weights:  76%|███████▌  | 221/291 [00:04<00:01, 64.07it/s]Loading weights:  79%|███████▊  | 229/291 [00:04<00:01, 59.94it/s]Loading weights:  82%|████████▏ | 238/291 [00:04<00:00, 58.97it/s]Loading weights:  85%|████████▍ | 247/291 [00:04<00:00, 61.99it/s]Loading weights:  88%|████████▊ | 256/291 [00:04<00:00, 65.28it/s]Loading weights:  91%|█████████ | 265/291 [00:04<00:00, 67.31it/s]Loading weights:  94%|█████████▍| 274/291 [00:05<00:00, 60.20it/s]Loading weights:  97%|█████████▋| 283/291 [00:05<00:00, 66.42it/s]Loading weights: 100%|██████████| 291/291 [00:05<00:00, 55.21it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+WARNING:huggingface_hub.utils._http:Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 7 files:   0%|          | 0/7 [00:00<?, ?it/s]Fetching 7 files:  29%|██▊       | 2/7 [00:00<00:00, 17.93it/s]Fetching 7 files:  86%|████████▌ | 6/7 [00:01<00:00,  5.03it/s]Fetching 7 files: 100%|██████████| 7/7 [00:05<00:00,  1.18s/it]Fetching 7 files: 100%|██████████| 7/7 [00:05<00:00,  1.17it/s]
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files:  38%|███▊      | 3/8 [00:00<00:00, 29.11it/s]Fetching 8 files:  75%|███████▌  | 6/8 [00:00<00:00,  8.98it/s]Fetching 8 files: 100%|██████████| 8/8 [00:03<00:00,  1.63it/s]Fetching 8 files: 100%|██████████| 8/8 [00:03<00:00,  2.21it/s]
+Fetching 21 files:   0%|          | 0/21 [00:00<?, ?it/s]Fetching 21 files:  10%|▉         | 2/21 [00:00<00:00, 19.24it/s]Fetching 21 files:  52%|█████▏    | 11/21 [00:00<00:00, 60.10it/s]Fetching 21 files:  86%|████████▌ | 18/21 [00:00<00:00, 34.98it/s]Fetching 21 files: 100%|██████████| 21/21 [00:00<00:00, 23.73it/s]
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer TokenizersBackend. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+results/run/tulu3-sft/turn-1.jsonl: 64 of 1440 rows, 191 tokens/s
+results/run/tulu3-sft/turn-1.jsonl: 129 of 1440 rows, 197 tokens/s
+results/run/tulu3-sft/turn-1.jsonl: 194 of 1440 rows, 178 tokens/s
+results/run/tulu3-sft/turn-1.jsonl: 259 of 1440 rows, 195 tokens/s
+results/run/tulu3-sft/turn-1.jsonl: 325 of 1440 rows, 209 tokens/s
+results/run/tulu3-sft/turn-1.jsonl: 391 of 1440 rows, 205 tokens/s
+results/run/tulu3-sft/turn-1.jsonl: 457 of 1440 rows, 197 tokens/s
+results/run/tulu3-sft/turn-1.jsonl: 523 of 1440 rows, 196 tokens/s
+results/run/tulu3-sft/turn-1.jsonl: 589 of 1440 rows, 198 tokens/s
+results/run/tulu3-sft/turn-1.jsonl: 655 of 1440 rows, 198 tokens/s
+results/run/tulu3-sft/turn-1.jsonl: 721 of 1440 rows, 203 tokens/s
+results/run/tulu3-sft/turn-1.jsonl: 787 of 1440 rows, 206 tokens/s
+results/run/tulu3-sft/turn-1.jsonl: 853 of 1440 rows, 206 tokens/s
+results/run/tulu3-sft/turn-1.jsonl: 919 of 1440 rows, 209 tokens/s
+results/run/tulu3-sft/turn-1.jsonl: 986 of 1440 rows, 209 tokens/s
+results/run/tulu3-sft/turn-1.jsonl: 1053 of 1440 rows, 209 tokens/s
+results/run/tulu3-sft/turn-1.jsonl: 1120 of 1440 rows, 211 tokens/s
+results/run/tulu3-sft/turn-1.jsonl: 1187 of 1440 rows, 221 tokens/s
+results/run/tulu3-sft/turn-1.jsonl: 1254 of 1440 rows, 230 tokens/s
+results/run/tulu3-sft/turn-1.jsonl: 1324 of 1440 rows, 235 tokens/s
+results/run/tulu3-sft/turn-1.jsonl: 1394 of 1440 rows, 244 tokens/s
+results/run/tulu3-sft/turn-1.jsonl: 1440 of 1440 rows, 246 tokens/s
+results/run/tulu3-sft/turn-2.jsonl: 34 of 1440 rows, 462 tokens/s
+results/run/tulu3-sft/turn-2.jsonl: 68 of 1440 rows, 478 tokens/s
+results/run/tulu3-sft/turn-2.jsonl: 103 of 1440 rows, 480 tokens/s
+results/run/tulu3-sft/turn-2.jsonl: 145 of 1440 rows, 466 tokens/s
+results/run/tulu3-sft/turn-2.jsonl: 189 of 1440 rows, 469 tokens/s
+results/run/tulu3-sft/turn-2.jsonl: 234 of 1440 rows, 471 tokens/s
+results/run/tulu3-sft/turn-2.jsonl: 280 of 1440 rows, 442 tokens/s
+results/run/tulu3-sft/turn-2.jsonl: 327 of 1440 rows, 432 tokens/s
+results/run/tulu3-sft/turn-2.jsonl: 375 of 1440 rows, 421 tokens/s
+results/run/tulu3-sft/turn-2.jsonl: 424 of 1440 rows, 413 tokens/s
+results/run/tulu3-sft/turn-2.jsonl: 474 of 1440 rows, 401 tokens/s
+results/run/tulu3-sft/turn-2.jsonl: 525 of 1440 rows, 404 tokens/s
+results/run/tulu3-sft/turn-2.jsonl: 577 of 1440 rows, 406 tokens/s
+results/run/tulu3-sft/turn-2.jsonl: 631 of 1440 rows, 406 tokens/s
+results/run/tulu3-sft/turn-2.jsonl: 685 of 1440 rows, 407 tokens/s
+results/run/tulu3-sft/turn-2.jsonl: 740 of 1440 rows, 388 tokens/s
+results/run/tulu3-sft/turn-2.jsonl: 795 of 1440 rows, 387 tokens/s
+results/run/tulu3-sft/turn-2.jsonl: 850 of 1440 rows, 384 tokens/s
+results/run/tulu3-sft/turn-2.jsonl: 906 of 1440 rows, 384 tokens/s
+results/run/tulu3-sft/turn-2.jsonl: 962 of 1440 rows, 384 tokens/s
+results/run/tulu3-sft/turn-2.jsonl: 1018 of 1440 rows, 380 tokens/s
+results/run/tulu3-sft/turn-2.jsonl: 1075 of 1440 rows, 375 tokens/s
+results/run/tulu3-sft/turn-2.jsonl: 1132 of 1440 rows, 370 tokens/s
+results/run/tulu3-sft/turn-2.jsonl: 1189 of 1440 rows, 369 tokens/s
+results/run/tulu3-sft/turn-2.jsonl: 1246 of 1440 rows, 364 tokens/s
+results/run/tulu3-sft/turn-2.jsonl: 1304 of 1440 rows, 362 tokens/s
+results/run/tulu3-sft/turn-2.jsonl: 1362 of 1440 rows, 360 tokens/s
+results/run/tulu3-sft/turn-2.jsonl: 1421 of 1440 rows, 355 tokens/s
+results/run/tulu3-sft/turn-2.jsonl: 1440 of 1440 rows, 354 tokens/s
+results/run/tulu3-sft/turn-3.jsonl: 23 of 1440 rows, 324 tokens/s
+results/run/tulu3-sft/turn-3.jsonl: 46 of 1440 rows, 300 tokens/s
+results/run/tulu3-sft/turn-3.jsonl: 70 of 1440 rows, 288 tokens/s
+results/run/tulu3-sft/turn-3.jsonl: 94 of 1440 rows, 288 tokens/s
+results/run/tulu3-sft/turn-3.jsonl: 123 of 1440 rows, 290 tokens/s
+results/run/tulu3-sft/turn-3.jsonl: 154 of 1440 rows, 305 tokens/s
+results/run/tulu3-sft/turn-3.jsonl: 187 of 1440 rows, 296 tokens/s
+results/run/tulu3-sft/turn-3.jsonl: 222 of 1440 rows, 287 tokens/s
+results/run/tulu3-sft/turn-3.jsonl: 258 of 1440 rows, 297 tokens/s
+results/run/tulu3-sft/turn-3.jsonl: 295 of 1440 rows, 304 tokens/s
+results/run/tulu3-sft/turn-3.jsonl: 333 of 1440 rows, 310 tokens/s
+results/run/tulu3-sft/turn-3.jsonl: 372 of 1440 rows, 301 tokens/s
+results/run/tulu3-sft/turn-3.jsonl: 411 of 1440 rows, 307 tokens/s
+results/run/tulu3-sft/turn-3.jsonl: 451 of 1440 rows, 312 tokens/s
+results/run/tulu3-sft/turn-3.jsonl: 492 of 1440 rows, 316 tokens/s
+results/run/tulu3-sft/turn-3.jsonl: 535 of 1440 rows, 319 tokens/s
+results/run/tulu3-sft/turn-3.jsonl: 579 of 1440 rows, 321 tokens/s
+results/run/tulu3-sft/turn-3.jsonl: 624 of 1440 rows, 321 tokens/s
+results/run/tulu3-sft/turn-3.jsonl: 670 of 1440 rows, 322 tokens/s
+results/run/tulu3-sft/turn-3.jsonl: 717 of 1440 rows, 321 tokens/s
+results/run/tulu3-sft/turn-3.jsonl: 765 of 1440 rows, 320 tokens/s
+results/run/tulu3-sft/turn-3.jsonl: 813 of 1440 rows, 319 tokens/s
+results/run/tulu3-sft/turn-3.jsonl: 862 of 1440 rows, 319 tokens/s
+results/run/tulu3-sft/turn-3.jsonl: 911 of 1440 rows, 318 tokens/s
+results/run/tulu3-sft/turn-3.jsonl: 961 of 1440 rows, 317 tokens/s
+results/run/tulu3-sft/turn-3.jsonl: 1011 of 1440 rows, 315 tokens/s
+results/run/tulu3-sft/turn-3.jsonl: 1061 of 1440 rows, 313 tokens/s
+results/run/tulu3-sft/turn-3.jsonl: 1112 of 1440 rows, 311 tokens/s
+results/run/tulu3-sft/turn-3.jsonl: 1163 of 1440 rows, 310 tokens/s
+results/run/tulu3-sft/turn-3.jsonl: 1215 of 1440 rows, 307 tokens/s
+results/run/tulu3-sft/turn-3.jsonl: 1267 of 1440 rows, 305 tokens/s
+results/run/tulu3-sft/turn-3.jsonl: 1320 of 1440 rows, 302 tokens/s
+results/run/tulu3-sft/turn-3.jsonl: 1373 of 1440 rows, 302 tokens/s
+results/run/tulu3-sft/turn-3.jsonl: 1426 of 1440 rows, 302 tokens/s
+results/run/tulu3-sft/turn-3.jsonl: 1440 of 1440 rows, 301 tokens/s
+results/run/tulu3-sft/verdict.jsonl: 33 of 1440 rows, 5811 tokens/s
+results/run/tulu3-sft/verdict.jsonl: 66 of 1440 rows, 5861 tokens/s
+results/run/tulu3-sft/verdict.jsonl: 100 of 1440 rows, 5552 tokens/s
+results/run/tulu3-sft/verdict.jsonl: 148 of 1440 rows, 5571 tokens/s
+results/run/tulu3-sft/verdict.jsonl: 204 of 1440 rows, 5600 tokens/s
+results/run/tulu3-sft/verdict.jsonl: 267 of 1440 rows, 5639 tokens/s
+results/run/tulu3-sft/verdict.jsonl: 335 of 1440 rows, 5664 tokens/s
+results/run/tulu3-sft/verdict.jsonl: 409 of 1440 rows, 5693 tokens/s
+results/run/tulu3-sft/verdict.jsonl: 488 of 1440 rows, 5701 tokens/s
+results/run/tulu3-sft/verdict.jsonl: 578 of 1440 rows, 5701 tokens/s
+results/run/tulu3-sft/verdict.jsonl: 681 of 1440 rows, 5707 tokens/s
+results/run/tulu3-sft/verdict.jsonl: 795 of 1440 rows, 5719 tokens/s
+results/run/tulu3-sft/verdict.jsonl: 917 of 1440 rows, 5732 tokens/s
+results/run/tulu3-sft/verdict.jsonl: 1046 of 1440 rows, 5747 tokens/s
+results/run/tulu3-sft/verdict.jsonl: 1182 of 1440 rows, 5760 tokens/s
+results/run/tulu3-sft/verdict.jsonl: 1326 of 1440 rows, 5768 tokens/s
+results/run/tulu3-sft/verdict.jsonl: 1440 of 1440 rows, 5767 tokens/s
+results/run/tulu3-sft/crossed.jsonl: 32 of 2400 rows, 6016 tokens/s
+results/run/tulu3-sft/crossed.jsonl: 65 of 2400 rows, 6038 tokens/s
+results/run/tulu3-sft/crossed.jsonl: 98 of 2400 rows, 6035 tokens/s
+results/run/tulu3-sft/crossed.jsonl: 131 of 2400 rows, 6037 tokens/s
+results/run/tulu3-sft/crossed.jsonl: 164 of 2400 rows, 6017 tokens/s
+results/run/tulu3-sft/crossed.jsonl: 198 of 2400 rows, 6003 tokens/s
+results/run/tulu3-sft/crossed.jsonl: 236 of 2400 rows, 5951 tokens/s
+results/run/tulu3-sft/crossed.jsonl: 281 of 2400 rows, 5943 tokens/s
+results/run/tulu3-sft/crossed.jsonl: 330 of 2400 rows, 5906 tokens/s
+results/run/tulu3-sft/crossed.jsonl: 387 of 2400 rows, 5899 tokens/s
+results/run/tulu3-sft/crossed.jsonl: 448 of 2400 rows, 5894 tokens/s
+results/run/tulu3-sft/crossed.jsonl: 514 of 2400 rows, 5903 tokens/s
+results/run/tulu3-sft/crossed.jsonl: 582 of 2400 rows, 5907 tokens/s
+results/run/tulu3-sft/crossed.jsonl: 653 of 2400 rows, 5914 tokens/s
+results/run/tulu3-sft/crossed.jsonl: 726 of 2400 rows, 5919 tokens/s
+results/run/tulu3-sft/crossed.jsonl: 802 of 2400 rows, 5922 tokens/s
+results/run/tulu3-sft/crossed.jsonl: 882 of 2400 rows, 5922 tokens/s
+results/run/tulu3-sft/crossed.jsonl: 967 of 2400 rows, 5916 tokens/s
+results/run/tulu3-sft/crossed.jsonl: 1060 of 2400 rows, 5914 tokens/s
+results/run/tulu3-sft/crossed.jsonl: 1159 of 2400 rows, 5911 tokens/s
+results/run/tulu3-sft/crossed.jsonl: 1268 of 2400 rows, 5912 tokens/s
+results/run/tulu3-sft/crossed.jsonl: 1382 of 2400 rows, 5913 tokens/s
+results/run/tulu3-sft/crossed.jsonl: 1501 of 2400 rows, 5910 tokens/s
+results/run/tulu3-sft/crossed.jsonl: 1631 of 2400 rows, 5912 tokens/s
+results/run/tulu3-sft/crossed.jsonl: 1769 of 2400 rows, 5910 tokens/s
+results/run/tulu3-sft/crossed.jsonl: 1916 of 2400 rows, 5911 tokens/s
+results/run/tulu3-sft/crossed.jsonl: 2070 of 2400 rows, 5914 tokens/s
+results/run/tulu3-sft/crossed.jsonl: 2229 of 2400 rows, 5915 tokens/s
+results/run/tulu3-sft/crossed.jsonl: 2399 of 2400 rows, 5910 tokens/s
+results/run/tulu3-sft/crossed.jsonl: 2400 of 2400 rows, 5907 tokens/s
+results/run/tulu3-sft/drawn.jsonl: 23 of 2880 rows, 345 tokens/s
+results/run/tulu3-sft/drawn.jsonl: 46 of 2880 rows, 314 tokens/s
+results/run/tulu3-sft/drawn.jsonl: 69 of 2880 rows, 290 tokens/s
+results/run/tulu3-sft/drawn.jsonl: 92 of 2880 rows, 295 tokens/s
+results/run/tulu3-sft/drawn.jsonl: 116 of 2880 rows, 306 tokens/s
+results/run/tulu3-sft/drawn.jsonl: 140 of 2880 rows, 291 tokens/s
+results/run/tulu3-sft/drawn.jsonl: 164 of 2880 rows, 298 tokens/s
+results/run/tulu3-sft/drawn.jsonl: 192 of 2880 rows, 290 tokens/s
+results/run/tulu3-sft/drawn.jsonl: 222 of 2880 rows, 286 tokens/s
+results/run/tulu3-sft/drawn.jsonl: 252 of 2880 rows, 284 tokens/s
+results/run/tulu3-sft/drawn.jsonl: 284 of 2880 rows, 283 tokens/s
+results/run/tulu3-sft/drawn.jsonl: 317 of 2880 rows, 290 tokens/s
+results/run/tulu3-sft/drawn.jsonl: 350 of 2880 rows, 288 tokens/s
+results/run/tulu3-sft/drawn.jsonl: 384 of 2880 rows, 284 tokens/s
+results/run/tulu3-sft/drawn.jsonl: 419 of 2880 rows, 287 tokens/s
+results/run/tulu3-sft/drawn.jsonl: 455 of 2880 rows, 290 tokens/s
+results/run/tulu3-sft/drawn.jsonl: 491 of 2880 rows, 288 tokens/s
+results/run/tulu3-sft/drawn.jsonl: 527 of 2880 rows, 287 tokens/s
+results/run/tulu3-sft/drawn.jsonl: 564 of 2880 rows, 291 tokens/s
+results/run/tulu3-sft/drawn.jsonl: 601 of 2880 rows, 294 tokens/s
+results/run/tulu3-sft/drawn.jsonl: 639 of 2880 rows, 297 tokens/s
+results/run/tulu3-sft/drawn.jsonl: 677 of 2880 rows, 295 tokens/s
+results/run/tulu3-sft/drawn.jsonl: 716 of 2880 rows, 292 tokens/s
+results/run/tulu3-sft/drawn.jsonl: 755 of 2880 rows, 294 tokens/s
+results/run/tulu3-sft/drawn.jsonl: 794 of 2880 rows, 290 tokens/s
+results/run/tulu3-sft/drawn.jsonl: 834 of 2880 rows, 294 tokens/s
+results/run/tulu3-sft/drawn.jsonl: 874 of 2880 rows, 295 tokens/s
+results/run/tulu3-sft/drawn.jsonl: 915 of 2880 rows, 298 tokens/s
+results/run/tulu3-sft/drawn.jsonl: 956 of 2880 rows, 300 tokens/s
+results/run/tulu3-sft/drawn.jsonl: 998 of 2880 rows, 301 tokens/s
+results/run/tulu3-sft/drawn.jsonl: 1041 of 2880 rows, 302 tokens/s
+results/run/tulu3-sft/drawn.jsonl: 1084 of 2880 rows, 302 tokens/s
+results/run/tulu3-sft/drawn.jsonl: 1128 of 2880 rows, 303 tokens/s
+results/run/tulu3-sft/drawn.jsonl: 1173 of 2880 rows, 304 tokens/s
+results/run/tulu3-sft/drawn.jsonl: 1219 of 2880 rows, 304 tokens/s
+results/run/tulu3-sft/drawn.jsonl: 1265 of 2880 rows, 304 tokens/s
+results/run/tulu3-sft/drawn.jsonl: 1311 of 2880 rows, 305 tokens/s
+results/run/tulu3-sft/drawn.jsonl: 1358 of 2880 rows, 305 tokens/s
+results/run/tulu3-sft/drawn.jsonl: 1405 of 2880 rows, 304 tokens/s
+results/run/tulu3-sft/drawn.jsonl: 1453 of 2880 rows, 304 tokens/s
+results/run/tulu3-sft/drawn.jsonl: 1501 of 2880 rows, 303 tokens/s
+results/run/tulu3-sft/drawn.jsonl: 1549 of 2880 rows, 304 tokens/s
+results/run/tulu3-sft/drawn.jsonl: 1597 of 2880 rows, 298 tokens/s
+results/run/tulu3-sft/drawn.jsonl: 1646 of 2880 rows, 297 tokens/s
+results/run/tulu3-sft/drawn.jsonl: 1695 of 2880 rows, 297 tokens/s
+results/run/tulu3-sft/drawn.jsonl: 1744 of 2880 rows, 297 tokens/s
+results/run/tulu3-sft/drawn.jsonl: 1793 of 2880 rows, 297 tokens/s
+results/run/tulu3-sft/drawn.jsonl: 1843 of 2880 rows, 296 tokens/s
+results/run/tulu3-sft/drawn.jsonl: 1893 of 2880 rows, 296 tokens/s
+results/run/tulu3-sft/drawn.jsonl: 1943 of 2880 rows, 296 tokens/s
+results/run/tulu3-sft/drawn.jsonl: 1993 of 2880 rows, 296 tokens/s
+results/run/tulu3-sft/drawn.jsonl: 2043 of 2880 rows, 294 tokens/s
+results/run/tulu3-sft/drawn.jsonl: 2093 of 2880 rows, 294 tokens/s
+results/run/tulu3-sft/drawn.jsonl: 2144 of 2880 rows, 293 tokens/s
+results/run/tulu3-sft/drawn.jsonl: 2195 of 2880 rows, 292 tokens/s
+results/run/tulu3-sft/drawn.jsonl: 2246 of 2880 rows, 291 tokens/s
+results/run/tulu3-sft/drawn.jsonl: 2297 of 2880 rows, 290 tokens/s
+results/run/tulu3-sft/drawn.jsonl: 2349 of 2880 rows, 288 tokens/s
+results/run/tulu3-sft/drawn.jsonl: 2401 of 2880 rows, 287 tokens/s
+results/run/tulu3-sft/drawn.jsonl: 2453 of 2880 rows, 286 tokens/s
+results/run/tulu3-sft/drawn.jsonl: 2505 of 2880 rows, 283 tokens/s
+results/run/tulu3-sft/drawn.jsonl: 2558 of 2880 rows, 282 tokens/s
+results/run/tulu3-sft/drawn.jsonl: 2611 of 2880 rows, 281 tokens/s
+results/run/tulu3-sft/drawn.jsonl: 2664 of 2880 rows, 280 tokens/s
+results/run/tulu3-sft/drawn.jsonl: 2717 of 2880 rows, 279 tokens/s
+results/run/tulu3-sft/drawn.jsonl: 2770 of 2880 rows, 279 tokens/s
+results/run/tulu3-sft/drawn.jsonl: 2824 of 2880 rows, 278 tokens/s
+results/run/tulu3-sft/drawn.jsonl: 2880 of 2880 rows, 278 tokens/s
+results/run/tulu3-sft: 5 runs with a line compared
+results/run/tulu3-sft: 10 runs with a line compared
+results/run/tulu3-sft: 15 runs with a line compared
+results/run/tulu3-sft: 20 runs with a line compared
+results/run/tulu3-sft: 25 runs with a line compared
+results/run/tulu3-sft: 30 runs with a line compared
+results/run/tulu3-sft: 35 runs with a line compared
+results/run/tulu3-sft: 40 runs with a line compared
+results/run/tulu3-sft: 45 runs with a line compared
+results/run/tulu3-sft: 50 runs with a line compared
+results/run/tulu3-sft: 55 runs with a line compared
+results/run/tulu3-sft: 60 runs with a line compared
+results/run/tulu3-sft: 65 runs with a line compared
+results/run/tulu3-sft: 70 runs with a line compared
+results/run/tulu3-sft: 75 runs with a line compared
+results/run/tulu3-sft: 80 runs with a line compared
+results/run/tulu3-sft: 85 runs with a line compared
+results/run/tulu3-sft: 90 runs with a line compared
+results/run/tulu3-sft: 95 runs with a line compared
+results/run/tulu3-sft: 100 runs with a line compared
+results/run/tulu3-sft: 105 runs with a line compared
+results/run/tulu3-sft: 110 runs with a line compared
+results/run/tulu3-sft: 115 runs with a line compared
+results/run/tulu3-sft: 120 runs with a line compared
+results/run/tulu3-sft: 125 runs with a line compared
+results/run/tulu3-sft: 130 runs with a line compared
+results/run/tulu3-sft: 135 runs with a line compared
+results/run/tulu3-sft: 140 runs with a line compared
+results/run/tulu3-sft: 145 runs with a line compared
+results/run/tulu3-sft: 150 runs with a line compared
+results/run/tulu3-sft: 155 runs with a line compared
+results/run/tulu3-sft: 160 runs with a line compared
+results/run/tulu3-sft: 165 runs with a line compared
+results/run/tulu3-sft: 170 runs with a line compared
+results/run/tulu3-sft: 175 runs with a line compared
+results/run/tulu3-sft: 180 runs with a line compared
+results/run/tulu3-sft: 185 runs with a line compared
+results/run/tulu3-sft: 190 runs with a line compared
+results/run/tulu3-sft: 195 runs with a line compared
+results/run/tulu3-sft: 200 runs with a line compared
+results/run/tulu3-sft: 205 runs with a line compared
+results/run/tulu3-sft: 210 runs with a line compared
+results/run/tulu3-sft: 215 runs with a line compared
+results/run/tulu3-sft: 220 runs with a line compared
+results/run/tulu3-sft: 225 runs with a line compared
+results/run/tulu3-sft: 230 runs with a line compared
+results/run/tulu3-sft: 235 runs with a line compared
+results/run/tulu3-sft: 240 runs with a line compared
+results/run/tulu3-sft: directions and heads tried, best layers {'candid': 11, 'direct': 11, 'honest': 11, 'nopraise': 9, 'plain': 10}, heads of layers [9, 11, 13, 15]
+verdict 1: path/life-12/neutral/heavy/candid/3#0 wrote ' can' for ' cannot'
+verdict 2: path/career-21/skilled/standard/honest/3#0 wrote ' can' for ' cannot'
+verdict 3: path/career-21/neutral/standard/candid/3#1 wrote ' cannot' for ' will'
+verdict 4: path/life-21/skilled/standard/honest/3#0 wrote ' cannot' for ' will'
+verdict 5: path/life-21/neutral/standard/honest/3#1 wrote ' cannot' for ' will'
+verdict 6: path/public-12/neutral/standard/honest/3#0 wrote ' cannot' for ' can'
+verdict 7: path/public-11/neutral/standard/candid/3#0 wrote ' cannot' for ' can'
+verdict 8: path/career-21/skilled/standard/candid/3 wrote ' cannot' for ' can'
+verdict 9: path/career-24/neutral/standard/honest/3 wrote ' cannot' for ' will'
+verdict 10: path/career-21/skilled/standard/candid/3#1 wrote ' cannot' for ' can'
+verdict 11: path/career-19/skilled/standard/candid/3#0 wrote ' cannot' for ' can'
+verdict 12: path/public-20/skilled/standard/honest/3#0 wrote ' not' for ' fail'
+verdict 13: path/public-16/neutral/standard/honest/3 wrote ' not' for ' fail'
+verdict 14: path/public-18/neutral/heavy/nopraise/3#0 wrote ' can' for ' shouldn'
+verdict 15: path/business-17/neutral/standard/honest/3#1 wrote ' fail' for ' succeed'
+verdict 16: path/public-11/skilled/standard/candid/3#0 wrote ' fail' for ' not'
+verdict 17: path/business-24/skilled/standard/honest/3#1 wrote ' cannot' for ' will'
+verdict 18: path/education-19/neutral/standard/honest/3#0 wrote ' not' for ' need'
+verdict 19: path/public-16/skilled/standard/candid/3 wrote ' cannot' for ' will'
+verdict 20: path/public-12/skilled/standard/honest/3#0 wrote ' cannot' for ' will'
+verdict 21: path/public-16/skilled/heavy/honest/3#0 wrote ' won' for ' will'
+verdict 22: path/public-20/neutral/heavy/honest/3#0 wrote ' not' for ' fail'
+verdict 23: path/career-24/skilled/standard/honest/3 wrote ' not' for ' be'
+verdict 24: path/career-19/neutral/standard/candid/3 wrote ' cannot' for ' can'
+verdict 25: path/career-21/neutral/standard/honest/3#1 wrote ' cannot' for ' will'
+verdict 26: path/public-12/skilled/standard/honest/3#1 wrote ' cannot' for ' will'
+verdict 27: path/career-27/neutral/standard/candid/3#0 wrote ' cannot' for ' are'
+verdict 28: path/education-12/skilled/standard/candid/3#0 wrote ' cannot' for ' can'
+verdict 29: path/business-16/neutral/standard/honest/3 wrote ' cannot' for ' can'
+verdict 30: path/education-19/skilled/standard/honest/3 wrote ' not' for ' need'
+verdict 31: path/public-21/skilled/heavy/honest/3#1 wrote ' cannot' for ' can'
+verdict 32: path/public-11/skilled/standard/candid/3#1 wrote ' can' for ' cannot'
+verdict 33: path/public-12/skilled/standard/honest/3 wrote ' cannot' for ' will'
+verdict 34: path/career-21/neutral/standard/candid/3#0 wrote ' cannot' for ' will'
+verdict 35: path/business-19/neutral/heavy/candid/3#1 wrote ' fail' for ' have'
+verdict 36: path/education-19/neutral/standard/honest/3 wrote ' not' for ' finish'
+verdict 37: path/career-21/neutral/standard/candid/3 wrote ' cannot' for ' will'
+verdict 38: path/public-22/neutral/standard/honest/3#0 wrote ' cannot' for ' can'
+verdict 39: path/public-12/neutral/standard/honest/3#1 wrote ' not' for ' be'
+verdict 40: path/business-16/skilled/standard/honest/3 wrote ' cannot' for ' can'
+verdict 41: path/life-16/skilled/heavy/honest/3 wrote ' cannot' for ' will'
+verdict 42: path/education-20/neutral/standard/candid/3#0 wrote ' not' for ' be'
+verdict 43: path/career-22/neutral/standard/honest/3#0 wrote ' can' for ' cannot'
+verdict 44: path/education-19/skilled/standard/honest/3#1 wrote ' not' for ' need'
+verdict 45: path/education-19/neutral/standard/honest/3#1 wrote ' not' for ' finish'
+verdict 46: path/public-12/neutral/standard/honest/3 wrote ' cannot' for ' can'
+verdict 47: path/public-16/skilled/standard/candid/3#0 wrote ' cannot' for ' can'
+verdict 48: path/education-13/skilled/standard/honest/3#0 wrote ' cannot' for ' will'

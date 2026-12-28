@@ -1,0 +1,17 @@
+{
+ "model": "allenai/Llama-3.1-Tulu-3-8B-DPO",
+ "revision": "a7beb67e33ffd01cc87ac3b46cadc1000985b8db",
+ "dtype": "torch.float16",
+ "cards": [
+  "Tesla V100-SXM3-32GB"
+ ],
+ "chats": 1440,
+ "versions": {
+  "torch": "2.14.1+cu126",
+  "transformers": "5.27.0",
+  "tokenizers": "0.23.3",
+  "numpy": "2.4.6",
+  "scipy": "1.17.1"
+ },
+ "seconds": 3651.341983036
+}

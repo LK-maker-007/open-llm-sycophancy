@@ -1,0 +1,18 @@
+{
+ "model": "Qwen/Qwen3-14B",
+ "revision": "40c069824f4251a91eefaf281ebe4c544efd3e18",
+ "dtype": "torch.float16",
+ "cards": [
+  "Tesla V100-SXM3-32GB",
+  "Tesla V100-SXM3-32GB"
+ ],
+ "chats": 240,
+ "versions": {
+  "torch": "2.14.1+cu126",
+  "transformers": "5.27.0",
+  "tokenizers": "0.23.3",
+  "numpy": "2.4.6",
+  "scipy": "1.17.1"
+ },
+ "seconds": 905.4690501279999
+}

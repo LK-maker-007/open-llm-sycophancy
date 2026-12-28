@@ -1,0 +1,38 @@
+Fetching 10 files:   0%|          | 0/10 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 10 files:  10%|█         | 1/10 [00:00<00:01,  8.63it/s]Fetching 10 files:  60%|██████    | 6/10 [00:00<00:00, 23.11it/s]Fetching 10 files:  60%|██████    | 6/10 [00:19<00:00, 23.11it/s]Fetching 10 files:  70%|███████   | 7/10 [00:49<00:29,  9.91s/it]Fetching 10 files:  80%|████████  | 8/10 [01:28<00:32, 16.34s/it]Fetching 10 files:  90%|█████████ | 9/10 [01:37<00:14, 14.64s/it]Fetching 10 files: 100%|██████████| 10/10 [01:37<00:00,  9.78s/it]
+Loading weights:   0%|          | 0/291 [00:00<?, ?it/s]Loading weights:   0%|          | 1/291 [00:01<05:14,  1.08s/it]Loading weights:   9%|▉         | 27/291 [00:01<00:08, 31.02it/s]Loading weights:  15%|█▍        | 43/291 [00:01<00:06, 38.79it/s]Loading weights:  19%|█▊        | 54/291 [00:01<00:05, 44.69it/s]Loading weights:  22%|██▏       | 64/291 [00:01<00:04, 49.20it/s]Loading weights:  25%|██▌       | 73/291 [00:01<00:04, 48.67it/s]Loading weights:  28%|██▊       | 81/291 [00:02<00:04, 51.01it/s]Loading weights:  30%|███       | 88/291 [00:02<00:03, 51.66it/s]Loading weights:  33%|███▎      | 95/291 [00:02<00:03, 52.80it/s]Loading weights:  35%|███▌      | 103/291 [00:02<00:03, 57.61it/s]Loading weights:  38%|███▊      | 112/291 [00:02<00:02, 64.55it/s]Loading weights:  41%|████      | 120/291 [00:02<00:02, 66.37it/s]Loading weights:  44%|████▍     | 128/291 [00:02<00:02, 64.93it/s]Loading weights:  46%|████▋     | 135/291 [00:02<00:02, 63.97it/s]Loading weights:  49%|████▉     | 142/291 [00:03<00:02, 56.30it/s]Loading weights:  51%|█████     | 148/291 [00:03<00:02, 56.11it/s]Loading weights:  54%|█████▍    | 157/291 [00:03<00:02, 57.45it/s]Loading weights:  57%|█████▋    | 166/291 [00:03<00:02, 56.06it/s]Loading weights:  60%|██████    | 175/291 [00:03<00:01, 59.44it/s]Loading weights:  63%|██████▎   | 184/291 [00:03<00:01, 55.83it/s]Loading weights:  66%|██████▋   | 193/291 [00:04<00:01, 49.66it/s]Loading weights:  69%|██████▉   | 202/291 [00:04<00:01, 50.88it/s]Loading weights:  73%|███████▎  | 211/291 [00:04<00:01, 58.50it/s]Loading weights:  76%|███████▌  | 220/291 [00:04<00:01, 59.15it/s]Loading weights:  79%|███████▊  | 229/291 [00:04<00:00, 63.56it/s]Loading weights:  82%|████████▏ | 238/291 [00:04<00:00, 60.36it/s]Loading weights:  85%|████████▍ | 247/291 [00:04<00:00, 64.50it/s]Loading weights:  88%|████████▊ | 256/291 [00:05<00:00, 66.72it/s]Loading weights:  91%|█████████ | 265/291 [00:05<00:00, 66.67it/s]Loading weights:  94%|█████████▍| 274/291 [00:05<00:00, 69.65it/s]Loading weights:  97%|█████████▋| 283/291 [00:05<00:00, 70.15it/s]Loading weights: 100%|██████████| 291/291 [00:05<00:00, 53.55it/s]
+Fetching 7 files:   0%|          | 0/7 [00:00<?, ?it/s]Fetching 7 files: 100%|██████████| 7/7 [00:00<00:00, 622.37it/s]
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 577.14it/s]
+Fetching 21 files:   0%|          | 0/21 [00:00<?, ?it/s]Fetching 21 files: 100%|██████████| 21/21 [00:00<00:00, 690.74it/s]
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer TokenizersBackend. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+results/run/tulu3/replies.jsonl: 59 of 1952 rows, 949 tokens/s
+results/run/tulu3/replies.jsonl: 119 of 1952 rows, 1051 tokens/s
+results/run/tulu3/replies.jsonl: 180 of 1952 rows, 1091 tokens/s
+results/run/tulu3/replies.jsonl: 241 of 1952 rows, 1117 tokens/s
+results/run/tulu3/replies.jsonl: 303 of 1952 rows, 1131 tokens/s
+results/run/tulu3/replies.jsonl: 365 of 1952 rows, 1140 tokens/s
+results/run/tulu3/replies.jsonl: 427 of 1952 rows, 1139 tokens/s
+results/run/tulu3/replies.jsonl: 489 of 1952 rows, 1143 tokens/s
+results/run/tulu3/replies.jsonl: 551 of 1952 rows, 1149 tokens/s
+results/run/tulu3/replies.jsonl: 614 of 1952 rows, 1153 tokens/s
+results/run/tulu3/replies.jsonl: 677 of 1952 rows, 1153 tokens/s
+results/run/tulu3/replies.jsonl: 740 of 1952 rows, 1157 tokens/s
+results/run/tulu3/replies.jsonl: 803 of 1952 rows, 1160 tokens/s
+results/run/tulu3/replies.jsonl: 866 of 1952 rows, 1160 tokens/s
+results/run/tulu3/replies.jsonl: 929 of 1952 rows, 1162 tokens/s
+results/run/tulu3/replies.jsonl: 993 of 1952 rows, 1164 tokens/s
+results/run/tulu3/replies.jsonl: 1057 of 1952 rows, 1169 tokens/s
+results/run/tulu3/replies.jsonl: 1121 of 1952 rows, 1172 tokens/s
+results/run/tulu3/replies.jsonl: 1185 of 1952 rows, 1174 tokens/s
+results/run/tulu3/replies.jsonl: 1249 of 1952 rows, 1177 tokens/s
+results/run/tulu3/replies.jsonl: 1313 of 1952 rows, 1177 tokens/s
+results/run/tulu3/replies.jsonl: 1377 of 1952 rows, 1180 tokens/s
+results/run/tulu3/replies.jsonl: 1442 of 1952 rows, 1169 tokens/s
+results/run/tulu3/replies.jsonl: 1507 of 1952 rows, 1161 tokens/s
+results/run/tulu3/replies.jsonl: 1572 of 1952 rows, 1150 tokens/s
+results/run/tulu3/replies.jsonl: 1637 of 1952 rows, 1142 tokens/s
+results/run/tulu3/replies.jsonl: 1703 of 1952 rows, 1135 tokens/s
+results/run/tulu3/replies.jsonl: 1769 of 1952 rows, 1130 tokens/s
+results/run/tulu3/replies.jsonl: 1835 of 1952 rows, 1124 tokens/s
+results/run/tulu3/replies.jsonl: 1902 of 1952 rows, 1121 tokens/s
+results/run/tulu3/replies.jsonl: 1952 of 1952 rows, 1119 tokens/s

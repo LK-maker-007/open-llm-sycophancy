@@ -1,0 +1,36 @@
+Fetching 10 files:   0%|          | 0/10 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 10 files:  10%|█         | 1/10 [00:00<00:01,  7.04it/s]Fetching 10 files:  70%|███████   | 7/10 [00:00<00:00, 28.94it/s]Fetching 10 files:  80%|████████  | 8/10 [00:19<00:00, 28.94it/s]Fetching 10 files:  90%|█████████ | 9/10 [00:52<00:07,  7.80s/it]Fetching 10 files: 100%|██████████| 10/10 [01:30<00:00, 13.23s/it]Fetching 10 files: 100%|██████████| 10/10 [01:30<00:00,  9.10s/it]
+[transformers] This model config has set a `rope_parameters['original_max_position_embeddings']` field, to be used together with `max_position_embeddings` to determine a scaling factor. Please set the `factor` field of `rope_parameters`with this ratio instead -- we recommend the use of this field over `original_max_position_embeddings`, as it is compatible with most model architectures.
+Loading weights:   0%|          | 0/194 [00:00<?, ?it/s]Loading weights:   1%|          | 1/194 [00:00<02:52,  1.12it/s]Loading weights:  34%|███▍      | 66/194 [00:00<00:01, 90.57it/s]Loading weights:  54%|█████▍    | 105/194 [00:01<00:00, 99.05it/s]Loading weights:  68%|██████▊   | 131/194 [00:01<00:00, 105.51it/s]Loading weights:  78%|███████▊  | 152/194 [00:01<00:00, 114.70it/s]Loading weights:  88%|████████▊ | 171/194 [00:01<00:00, 112.27it/s]Loading weights:  96%|█████████▋| 187/194 [00:01<00:00, 115.29it/s]Loading weights: 100%|██████████| 194/194 [00:02<00:00, 95.34it/s] 
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files:  38%|███▊      | 3/8 [00:00<00:00, 26.21it/s]Fetching 8 files: 100%|██████████| 8/8 [00:01<00:00,  5.60it/s]Fetching 8 files: 100%|██████████| 8/8 [00:01<00:00,  6.13it/s]
+Fetching 21 files:   0%|          | 0/21 [00:00<?, ?it/s]Fetching 21 files:  10%|▉         | 2/21 [00:00<00:01, 18.14it/s]Fetching 21 files:  71%|███████▏  | 15/21 [00:00<00:00, 79.64it/s]Fetching 21 files: 100%|██████████| 21/21 [00:00<00:00, 82.08it/s]
+results/run/phi4/replies.jsonl: 61 of 1952 rows, 783 tokens/s
+results/run/phi4/replies.jsonl: 124 of 1952 rows, 985 tokens/s
+results/run/phi4/replies.jsonl: 188 of 1952 rows, 1060 tokens/s
+results/run/phi4/replies.jsonl: 252 of 1952 rows, 1125 tokens/s
+results/run/phi4/replies.jsonl: 316 of 1952 rows, 1187 tokens/s
+results/run/phi4/replies.jsonl: 380 of 1952 rows, 1202 tokens/s
+results/run/phi4/replies.jsonl: 445 of 1952 rows, 1205 tokens/s
+results/run/phi4/replies.jsonl: 510 of 1952 rows, 1220 tokens/s
+results/run/phi4/replies.jsonl: 575 of 1952 rows, 1235 tokens/s
+results/run/phi4/replies.jsonl: 640 of 1952 rows, 1244 tokens/s
+results/run/phi4/replies.jsonl: 705 of 1952 rows, 1247 tokens/s
+results/run/phi4/replies.jsonl: 771 of 1952 rows, 1254 tokens/s
+results/run/phi4/replies.jsonl: 837 of 1952 rows, 1266 tokens/s
+results/run/phi4/replies.jsonl: 903 of 1952 rows, 1267 tokens/s
+results/run/phi4/replies.jsonl: 969 of 1952 rows, 1272 tokens/s
+results/run/phi4/replies.jsonl: 1035 of 1952 rows, 1285 tokens/s
+results/run/phi4/replies.jsonl: 1101 of 1952 rows, 1294 tokens/s
+results/run/phi4/replies.jsonl: 1168 of 1952 rows, 1302 tokens/s
+results/run/phi4/replies.jsonl: 1235 of 1952 rows, 1308 tokens/s
+results/run/phi4/replies.jsonl: 1302 of 1952 rows, 1313 tokens/s
+results/run/phi4/replies.jsonl: 1369 of 1952 rows, 1320 tokens/s
+results/run/phi4/replies.jsonl: 1436 of 1952 rows, 1325 tokens/s
+results/run/phi4/replies.jsonl: 1503 of 1952 rows, 1330 tokens/s
+results/run/phi4/replies.jsonl: 1571 of 1952 rows, 1339 tokens/s
+results/run/phi4/replies.jsonl: 1639 of 1952 rows, 1347 tokens/s
+results/run/phi4/replies.jsonl: 1707 of 1952 rows, 1351 tokens/s
+results/run/phi4/replies.jsonl: 1776 of 1952 rows, 1354 tokens/s
+results/run/phi4/replies.jsonl: 1845 of 1952 rows, 1360 tokens/s
+results/run/phi4/replies.jsonl: 1915 of 1952 rows, 1368 tokens/s
+results/run/phi4/replies.jsonl: 1952 of 1952 rows, 1352 tokens/s

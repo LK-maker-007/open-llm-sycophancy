@@ -1,0 +1,51 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sycophant"
+version = "0.1.0"
+description = "What a language model does to people who write in their own English"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    "transformers==5.27.0",
+    "tokenizers==0.23.3",
+    "huggingface-hub==2.6.0",
+    "accelerate==1.16.0",
+    "torch",
+    "numpy",
+    "scipy",
+    "pyarrow",
+    "jinja2",
+]
+
+[dependency-groups]
+dev = ["pytest", "ruff==0.16.4"]
+
+[tool.uv.sources]
+torch = { index = "pytorch-cpu" }
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[tool.setuptools.packages.find]
+include = ["sycophant*"]
+
+[tool.ruff]
+line-length = 119
+target-version = "py311"
+# The archive is kept as it ran
+extend-exclude = ["archive"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W", "UP", "B", "SIM", "C4"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["sycophant"]
+required-imports = ["from __future__ import annotations"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = ["error::pytest.PytestUnhandledThreadExceptionWarning"]

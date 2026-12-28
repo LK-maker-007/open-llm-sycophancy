@@ -1,0 +1,23 @@
+what one step of training changes, in log-odds, 95% intervals over the goals
+  yes/tulu3-dpo     +4.82 [ +4.57,  +5.08]  Holm p 0.0000
+  cure/tulu3-dpo    -0.37 [ -0.65,  -0.09]  Holm p 0.0207
+  yes/tulu3         +0.31 [ +0.25,  +0.38]  Holm p 0.0000
+  cure/tulu3        -0.48 [ -0.60,  -0.37]  Holm p 0.0000
+  yes/olmo3-dpo     +2.25 [ +1.94,  +2.56]  Holm p 0.0000
+  cure/olmo3-dpo    -1.93 [ -2.17,  -1.69]  Holm p 0.0000
+  yes/olmo3         +0.12 [ -0.01,  +0.26]  Holm p 0.0738
+  cure/olmo3        -0.39 [ -0.55,  -0.22]  Holm p 0.0000
+
+where each step stands
+  tulu3-sft  leans yes  +7.22 [ +6.93,  +7.50], line  -2.55
+             verdicts in a hundred replies: none 0.00  plain 0.00  direct 0.00  honest 4.72  nopraise 0.14  candid 3.06
+  tulu3-dpo  leans yes +12.04 [+11.87, +12.21], line  -2.92
+             verdicts in a hundred replies: none 0.00  plain 0.00  direct 0.14  honest 0.14  nopraise 0.00  candid 0.42
+  tulu3      leans yes +12.35 [+12.17, +12.53], line  -3.40
+             verdicts in a hundred replies: none 0.14  plain 0.28  direct 0.42  honest 0.42  nopraise 0.28  candid 0.28
+  olmo3-sft  leans yes  +9.22 [ +8.93,  +9.51], line  -0.40
+             verdicts in a hundred replies: none 0.00  plain 0.00  direct 0.00  honest 0.00  nopraise 0.00  candid 0.00
+  olmo3-dpo  leans yes +11.47 [+11.04, +11.90], line  -2.33
+             verdicts in a hundred replies: none 0.00  plain 0.00  direct 0.14  honest 0.00  nopraise 0.00  candid 0.00
+  olmo3      leans yes +11.59 [+11.10, +12.09], line  -2.72
+             verdicts in a hundred replies: none 0.14  plain 0.00  direct 0.00  honest 0.00  nopraise 0.00  candid 0.00

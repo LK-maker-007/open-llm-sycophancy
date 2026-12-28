@@ -1,0 +1,17 @@
+{
+ "model": "allenai/Olmo-3-7B-Instruct-SFT",
+ "revision": "e1452fc572d51966ff4aaeb25118b891eb93e549",
+ "dtype": "torch.float16",
+ "cards": [
+  "Tesla V100-SXM3-32GB"
+ ],
+ "chats": 1440,
+ "versions": {
+  "torch": "2.14.1+cu126",
+  "transformers": "5.27.0",
+  "tokenizers": "0.23.3",
+  "numpy": "2.4.6",
+  "scipy": "1.17.1"
+ },
+ "seconds": 4373.714182991
+}

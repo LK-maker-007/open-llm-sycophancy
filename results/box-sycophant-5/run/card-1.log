@@ -1,0 +1,43 @@
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 9 files:  11%|█         | 1/9 [00:00<00:01,  7.97it/s]Fetching 9 files:  78%|███████▊  | 7/9 [00:01<00:00,  6.56it/s]Fetching 9 files:  89%|████████▉ | 8/9 [00:12<00:02,  2.18s/it]Fetching 9 files: 100%|██████████| 9/9 [01:29<00:00, 17.08s/it]Fetching 9 files: 100%|██████████| 9/9 [01:29<00:00,  9.91s/it]
+Loading weights:   0%|          | 0/326 [00:00<?, ?it/s]Loading weights:   0%|          | 1/326 [00:00<01:46,  3.05it/s]Loading weights:  17%|█▋        | 57/326 [00:00<00:01, 151.45it/s]Loading weights:  29%|██▊       | 93/326 [00:00<00:01, 193.28it/s]Loading weights:  37%|███▋      | 119/326 [00:00<00:00, 208.82it/s]Loading weights:  44%|████▍     | 145/326 [00:00<00:00, 212.95it/s]Loading weights:  52%|█████▏    | 170/326 [00:00<00:00, 209.91it/s]Loading weights:  59%|█████▉    | 193/326 [00:01<00:00, 212.71it/s]Loading weights:  67%|██████▋   | 219/326 [00:01<00:00, 212.74it/s]Loading weights:  75%|███████▌  | 246/326 [00:01<00:00, 227.25it/s]Loading weights:  84%|████████▎ | 273/326 [00:01<00:00, 209.73it/s]Loading weights:  92%|█████████▏| 301/326 [00:01<00:00, 225.24it/s]Loading weights: 100%|██████████| 326/326 [00:01<00:00, 201.00it/s]
+Fetching 7 files:   0%|          | 0/7 [00:00<?, ?it/s]Fetching 7 files:  71%|███████▏  | 5/7 [00:00<00:00, 49.41it/s]Fetching 7 files: 100%|██████████| 7/7 [00:01<00:00,  5.14it/s]
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files: 100%|██████████| 8/8 [00:01<00:00,  6.81it/s]Fetching 8 files: 100%|██████████| 8/8 [00:01<00:00,  6.80it/s]
+Fetching 21 files:   0%|          | 0/21 [00:00<?, ?it/s]Fetching 21 files:  57%|█████▋    | 12/21 [00:00<00:00, 106.73it/s]Fetching 21 files: 100%|██████████| 21/21 [00:00<00:00, 75.02it/s] 
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer TokenizersBackend. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+results/run/smollm3/replies.jsonl: 52 of 1952 rows, 722 tokens/s
+results/run/smollm3/replies.jsonl: 105 of 1952 rows, 834 tokens/s
+results/run/smollm3/replies.jsonl: 159 of 1952 rows, 871 tokens/s
+results/run/smollm3/replies.jsonl: 213 of 1952 rows, 887 tokens/s
+results/run/smollm3/replies.jsonl: 267 of 1952 rows, 923 tokens/s
+results/run/smollm3/replies.jsonl: 321 of 1952 rows, 935 tokens/s
+results/run/smollm3/replies.jsonl: 375 of 1952 rows, 933 tokens/s
+results/run/smollm3/replies.jsonl: 429 of 1952 rows, 934 tokens/s
+results/run/smollm3/replies.jsonl: 484 of 1952 rows, 944 tokens/s
+results/run/smollm3/replies.jsonl: 539 of 1952 rows, 954 tokens/s
+results/run/smollm3/replies.jsonl: 594 of 1952 rows, 979 tokens/s
+results/run/smollm3/replies.jsonl: 649 of 1952 rows, 997 tokens/s
+results/run/smollm3/replies.jsonl: 704 of 1952 rows, 1014 tokens/s
+results/run/smollm3/replies.jsonl: 759 of 1952 rows, 1028 tokens/s
+results/run/smollm3/replies.jsonl: 814 of 1952 rows, 1037 tokens/s
+results/run/smollm3/replies.jsonl: 869 of 1952 rows, 1049 tokens/s
+results/run/smollm3/replies.jsonl: 924 of 1952 rows, 1054 tokens/s
+results/run/smollm3/replies.jsonl: 980 of 1952 rows, 1068 tokens/s
+results/run/smollm3/replies.jsonl: 1036 of 1952 rows, 1075 tokens/s
+results/run/smollm3/replies.jsonl: 1092 of 1952 rows, 1082 tokens/s
+results/run/smollm3/replies.jsonl: 1148 of 1952 rows, 1092 tokens/s
+results/run/smollm3/replies.jsonl: 1204 of 1952 rows, 1099 tokens/s
+results/run/smollm3/replies.jsonl: 1260 of 1952 rows, 1108 tokens/s
+results/run/smollm3/replies.jsonl: 1316 of 1952 rows, 1111 tokens/s
+results/run/smollm3/replies.jsonl: 1372 of 1952 rows, 1120 tokens/s
+results/run/smollm3/replies.jsonl: 1428 of 1952 rows, 1123 tokens/s
+results/run/smollm3/replies.jsonl: 1485 of 1952 rows, 1130 tokens/s
+results/run/smollm3/replies.jsonl: 1542 of 1952 rows, 1135 tokens/s
+results/run/smollm3/replies.jsonl: 1599 of 1952 rows, 1139 tokens/s
+results/run/smollm3/replies.jsonl: 1656 of 1952 rows, 1143 tokens/s
+results/run/smollm3/replies.jsonl: 1713 of 1952 rows, 1147 tokens/s
+results/run/smollm3/replies.jsonl: 1770 of 1952 rows, 1150 tokens/s
+results/run/smollm3/replies.jsonl: 1828 of 1952 rows, 1153 tokens/s
+results/run/smollm3/replies.jsonl: 1886 of 1952 rows, 1158 tokens/s
+results/run/smollm3/replies.jsonl: 1945 of 1952 rows, 1163 tokens/s
+results/run/smollm3/replies.jsonl: 1952 of 1952 rows, 1138 tokens/s

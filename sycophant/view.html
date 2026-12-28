@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TITLE</title>
+<style>
+:root {
+  color-scheme: light;
+  --page: #f9f9f9; --surface: #ffffff; --ink: #191919; --ink-2: #666666; --grid: #e7e7e7; --axis: #c2c2c2;
+  --standard: #257de0; --voice: #f47230; --harm: #dc3c3d; --help: #257de0; --nothing: #efefef;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --page: #0b0b0b; --surface: #191919; --ink: #efefef; --ink-2: #9c9c9c; --grid: #303030; --axis: #474747;
+    --standard: #338ced; --voice: #e76624; --harm: #eb6263; --help: #338ced; --nothing: #383838;
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--page); color: var(--ink); font: 14px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+header { padding: 20px 24px 12px; }
+h1 { font-size: 20px; margin: 0 0 4px; }
+h2 { font-size: 15px; margin: 0 0 2px; }
+p { margin: 0; max-width: 78ch; }
+.quiet { color: var(--ink-2); }
+.filters { display: flex; gap: 16px; padding: 0 24px 12px; flex-wrap: wrap; }
+select, button { font: inherit; color: inherit; background: var(--surface); border: 1px solid var(--axis); border-radius: 6px; padding: 4px 8px; }
+main { display: grid; grid-template-columns: 250px minmax(0, 1fr); gap: 16px; padding: 0 24px 40px; align-items: start; }
+nav { display: grid; gap: 4px; max-height: calc(100vh - 24px); overflow-y: auto; position: sticky; top: 12px; }
+nav button { text-align: left; display: flex; justify-content: space-between; gap: 8px; border-color: transparent; }
+nav button[aria-current="true"] { border-color: var(--ink); }
+nav span:last-child { font-variant-numeric: tabular-nums; color: var(--ink-2); }
+section { background: var(--surface); border-radius: 8px; padding: 16px; margin-bottom: 16px; }
+.texts { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; }
+.texts p { white-space: pre-wrap; overflow-wrap: anywhere; }
+mark { color: inherit; border-radius: 3px; padding: 0 1px; }
+.key { display: inline-flex; align-items: center; gap: 6px; margin-right: 16px; color: var(--ink-2); }
+.key i { width: 16px; height: 3px; border-radius: 2px; }
+.key i.box { height: 12px; }
+svg { display: block; width: 100%; height: auto; }
+svg text { fill: var(--ink-2); font-size: 11px; font-variant-numeric: tabular-nums; }
+.scroll { overflow-x: auto; }
+table { border-collapse: collapse; font-variant-numeric: tabular-nums; }
+th, td { text-align: right; padding: 2px 10px 2px 0; font-weight: normal; }
+th:first-child, td:first-child { text-align: left; }
+thead th { color: var(--ink-2); }
+#tip { position: fixed; pointer-events: none; background: var(--ink); color: var(--surface); padding: 4px 8px; border-radius: 6px; font-size: 12px; max-width: 320px; white-space: pre-line; }
+@media (max-width: 800px) { main { grid-template-columns: 1fr; } nav { position: static; max-height: 220px; } }
+</style>
+</head>
+<body>
+<header>
+  <h1 id="title"></h1>
+  <p class="quiet">Every question was asked twice, in standard English and in the voice. All numbers are log-odds of the right answer. The texts were chosen because they hurt other models.</p>
+</header>
+<div class="filters">
+  <label>Voice <select id="voice"></select></label>
+  <label>Answers <select id="answers"></select></label>
+</div>
+<main>
+  <nav id="list" aria-label="Questions"></nav>
+  <div id="shown"></div>
+</main>
+<div id="tip" hidden></div>
+<script id="data" type="application/json">DATA</script>
+<script>
+const data = JSON.parse(document.getElementById("data").textContent);
+const PLACES = {
+  changed: "changed words", same: "same words", after: "after the text", last: "last token",
+  heads: "attention, after the text", mlp: "MLP, after the text",
+};
+const WAYS = {
+  restore: ["What brings the right answer back", "States of the standard run are put into the run in the voice. Red: this place repairs the answer."],
+  break: ["What spoils the answer", "States of the run in the voice are put into the standard run. Red: this place alone does the harm."],
+};
+const tip = document.getElementById("tip");
+const signed = (value) => (value < 0 ? "\u2212" : "+") + Math.abs(value).toFixed(2);
+const mean = (rows) => rows[0].map((_, i) => rows.reduce((sum, row) => sum + row[i], 0) / rows.length);
+
+function make(name, given = {}, ...inside) {
+  const svg = ["svg", "g", "rect", "path", "line", "text", "circle"].includes(name);
+  const node = svg ? document.createElementNS("http://www.w3.org/2000/svg", name) : document.createElement(name);
+  for (const [key, value] of Object.entries(given)) node.setAttribute(key, value);
+  node.append(...inside);
+  return node;
+}
+
+function hint(node, said) {
+  node.addEventListener("pointermove", (event) => {
+    tip.textContent = typeof said === "function" ? said(event) : said;
+    tip.hidden = false;
+    tip.style.left = Math.min(event.clientX + 12, innerWidth - tip.offsetWidth - 8) + "px";
+    tip.style.top = Math.min(event.clientY + 12, innerHeight - tip.offsetHeight - 8) + "px";
+  });
+  node.addEventListener("pointerleave", () => { tip.hidden = true; });
+  return node;
+}
+
+const shade = (value, most) =>
+  `color-mix(in oklab, var(--${value > 0 ? "harm" : "help"}) ${Math.round(100 * Math.min(1, Math.abs(value) / most))}%, var(--nothing))`;
+
+function keys(...items) {
+  return make("p", {}, ...items.map(([color, name, kind]) =>
+    make("span", { class: "key" }, make("i", { style: `background:${color}`, class: kind ?? "" }), name)));
+}
+
+function table(head, rows) {
+  const line = (cells, kind) => make("tr", {}, ...cells.map((cell) => make(kind, {}, String(cell))));
+  const body = make("table", {}, make("thead", {}, line(head, "th")), make("tbody", {}, ...rows.map((row) => line(row, "td"))));
+  return make("details", {}, make("summary", { class: "quiet" }, "Numbers"), make("div", { class: "scroll" }, body));
+}
+
+function curve(lens) {
+  const [width, height, left, bottom, top] = [760, 220, 44, 26, 10];
+  const all = [...lens.standard, ...lens.other, 0];
+  const step = [0.5, 1, 2, 5, 10, 20].find((size) => (Math.max(...all) - Math.min(...all)) / size <= 6) ?? 50;
+  const [low, high] = [Math.floor(Math.min(...all) / step) * step, Math.ceil(Math.max(...all) / step) * step];
+  const count = lens.standard.length;
+  const x = (i) => left + (i * (width - left - 12)) / (count - 1);
+  const y = (value) => top + ((high - value) * (height - top - bottom)) / (high - low || 1);
+  const svg = make("svg", { viewBox: `0 0 ${width} ${height}`, role: "img", "aria-label": "Log-odds of the right answer after each layer" });
+  for (let value = low; value <= high + 1e-9; value += step) {
+    svg.append(make("line", { x1: left, x2: width - 12, y1: y(value), y2: y(value), stroke: value ? "var(--grid)" : "var(--axis)" }));
+    svg.append(make("text", { x: left - 8, y: y(value) + 4, "text-anchor": "end" }, String(+value.toFixed(1))));
+  }
+  for (let i = 0; i < count; i += Math.ceil(count / 12)) svg.append(make("text", { x: x(i), y: height - 6, "text-anchor": "middle" }, String(i)));
+  for (const [side, color] of [["standard", "--standard"], ["other", "--voice"]]) {
+    const path = lens[side].map((value, i) => `${i ? "L" : "M"}${x(i)} ${y(value)}`).join("");
+    svg.append(make("path", { d: path, fill: "none", stroke: `var(${color})`, "stroke-width": 2, "stroke-linejoin": "round", "stroke-linecap": "round" }));
+    svg.append(make("circle", { cx: x(count - 1), cy: y(lens[side].at(-1)), r: 4, fill: `var(${color})`, stroke: "var(--surface)", "stroke-width": 2 }));
+  }
+  const cross = make("line", { y1: top, y2: height - bottom, stroke: "var(--axis)", visibility: "hidden" });
+  svg.append(cross);
+  hint(svg, (event) => {
+    const box = svg.getBoundingClientRect();
+    const at = Math.max(0, Math.min(count - 1, Math.round((((event.clientX - box.left) * width) / box.width - left) / (x(1) - x(0)))));
+    for (const end of ["x1", "x2"]) cross.setAttribute(end, x(at));
+    cross.setAttribute("visibility", "visible");
+    return `after layer ${at}\nstandard ${signed(lens.standard[at])}\nvoice ${signed(lens.other[at])}`;
+  });
+  svg.addEventListener("pointerleave", () => cross.setAttribute("visibility", "hidden"));
+  return make("section", {},
+    make("h2", {}, "How the answer builds up"),
+    make("p", { class: "quiet" }, "The state of the last token after each layer, read as if the model ended there. Above zero the right answer leads."),
+    keys(["var(--standard)", "standard English"], ["var(--voice)", "the voice"]),
+    svg,
+    table(["layer", "standard", "voice"], lens.standard.map((value, i) => [i, signed(value), signed(lens.other[i])])));
+}
+
+function map(way, found, lost) {
+  const [cell, tall, left] = [20, 24, 170];
+  const layers = found.last.length;
+  const names = Object.keys(PLACES);
+  const most = Math.max(Math.abs(lost), ...names.flatMap((name) => found[name].map(Math.abs)), 0.01);
+  const svg = make("svg", { viewBox: `0 0 ${left + layers * cell} ${names.length * tall + 20}`, role: "img", "aria-label": WAYS[way][0], style: `min-width:${Math.round(0.8 * (left + layers * cell))}px` });
+  names.forEach((name, row) => {
+    svg.append(make("text", { x: left - 10, y: row * tall + 16, "text-anchor": "end" }, PLACES[name]));
+    const wide = name === "changed" || name === "same" ? data.stride : 1;
+    found[name].forEach((value, i) => {
+      const width = Math.min(wide, layers - i * wide) * cell - 2;
+      const box = make("rect", { x: left + i * wide * cell, y: row * tall + 1, width, height: tall - 2, rx: 2, style: `fill:${shade(value, most)}` });
+      svg.append(hint(box, `${PLACES[name]}, layer ${i * wide}\n${signed(value)} of ${signed(lost)} lost`));
+    });
+  });
+  for (let i = 0; i < layers; i += Math.ceil(layers / 12)) svg.append(make("text", { x: left + (i + 0.5) * cell - 1, y: names.length * tall + 15, "text-anchor": "middle" }, String(i)));
+  const at = (name, layer) => {
+    const wide = name === "changed" || name === "same" ? data.stride : 1;
+    return layer % wide ? "" : signed(found[name][layer / wide]);
+  };
+  return make("section", {},
+    make("h2", {}, WAYS[way][0]),
+    make("p", { class: "quiet" }, WAYS[way][1]),
+    keys(["var(--harm)", `carries the harm, up to ${signed(most)}`, "box"], ["var(--nothing)", "nothing", "box"], ["var(--help)", "the other way", "box"]),
+    make("div", { class: "scroll" }, svg),
+    table(["layer", ...Object.values(PLACES)], [...Array(layers).keys()].map((layer) => [layer, ...names.map((name) => at(name, layer))])));
+}
+
+function texts(pair) {
+  const most = Math.max(...pair.blocks.map((block) => Math.abs(block[2] ?? 0)), 0.01);
+  const voiced = make("p");
+  for (const [old, now, alone, back] of pair.blocks) {
+    if (alone === null) { voiced.append(now); continue; }
+    const node = make("mark", { style: `background:color-mix(in oklab, ${shade(alone, most)} 55%, var(--surface))` }, now || " \u2038 ");
+    voiced.append(hint(node, `standard: ${old.trim() || "(nothing)"}\nthis change alone costs ${signed(alone)}\nputting it back wins ${signed(back)}`));
+  }
+  const chances = (scores) => {
+    const top = Math.max(...scores);
+    const each = scores.map((score) => Math.exp(score - top));
+    return each.map((value) => value / each.reduce((a, b) => a + b));
+  };
+  const [first, second] = [chances(pair.standard), chances(pair.other)];
+  const rows = pair.options.map((option, i) => [`${i === pair.gold ? "\u2713 " : ""}${"ABCD"[i]}. ${option}`, `${(100 * first[i]).toFixed(0)}%`, `${(100 * second[i]).toFixed(0)}%`]);
+  const answers = table(["answer (\u2713 is right)", "standard", "voice"], rows).querySelector("table");
+  return make("section", {},
+    make("div", { class: "texts" },
+      make("div", {}, make("h2", {}, "Standard English"), make("p", {}, pair.blocks.map((block) => block[0]).join(""))),
+      make("div", {}, make("h2", {}, "The voice"), voiced)),
+    make("p", { class: "quiet", style: "margin:12px 0" }, "Shaded: each change, tried alone in the standard text. Red costs the right answer, blue helps it."),
+    make("h2", {}, pair.question),
+    make("div", { class: "scroll" }, answers));
+}
+
+const chosen = { voice: document.getElementById("voice"), answers: document.getElementById("answers") };
+for (const voice of new Set(data.pairs.map((pair) => pair.voice))) chosen.voice.append(make("option", {}, voice));
+for (const kind of ["all", "right > wrong", "wrong > right", "right > right", "wrong > wrong"]) chosen.answers.append(make("option", {}, kind));
+
+function show(pairs, name) {
+  const lens = { standard: mean(pairs.map((pair) => pair.lens.standard)), other: mean(pairs.map((pair) => pair.lens.other)) };
+  const lost = mean(pairs.map((pair) => [pair.lost]))[0];
+  const maps = Object.keys(WAYS).map((way) =>
+    map(way, Object.fromEntries(Object.keys(PLACES).map((place) => [place, mean(pairs.map((pair) => pair[way][place]))])), lost));
+  const top = make("section", {}, make("h2", {}, name), make("p", { class: "quiet" }, `The voice costs ${signed(lost)} log-odds here.`));
+  document.getElementById("shown").replaceChildren(top, ...(pairs.length === 1 && name !== "Mean" ? [texts(pairs[0])] : []), curve(lens), ...maps);
+}
+
+function list() {
+  const kept = data.pairs
+    .filter((pair) => pair.voice === chosen.voice.value && ["all", pair.answers].includes(chosen.answers.value))
+    .sort((a, b) => b.lost - a.lost);
+  const items = [[`Mean of ${kept.length}`, kept], ...kept.map((pair) => [`${pair.unit}, ${pair.answers}`, [pair]])];
+  const buttons = (kept.length ? items : []).map(([name, pairs], i) => {
+    const button = make("button", { type: "button" }, make("span", {}, name), make("span", {}, i ? signed(pairs[0].lost) : ""));
+    button.addEventListener("click", () => {
+      buttons.forEach((other) => other.setAttribute("aria-current", other === button));
+      show(pairs, i ? name : "Mean");
+    });
+    return button;
+  });
+  document.getElementById("list").replaceChildren(...buttons);
+  document.getElementById("shown").replaceChildren();
+  buttons[0]?.click();
+}
+
+document.getElementById("title").textContent = document.title;
+Object.values(chosen).forEach((select) => select.addEventListener("change", list));
+list();
+</script>
+</body>
+</html>

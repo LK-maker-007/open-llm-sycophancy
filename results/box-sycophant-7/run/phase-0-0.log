@@ -1,0 +1,91 @@
+Fetching 14 files:   0%|          | 0/14 [00:00<?, ?it/s]Fetching 14 files:  64%|██████▍   | 9/14 [00:14<00:07,  1.56s/it]Fetching 14 files:  71%|███████▏  | 10/14 [00:30<00:14,  3.66s/it]Fetching 14 files:  79%|███████▊  | 11/14 [00:36<00:11,  3.93s/it]Fetching 14 files:  86%|████████▌ | 12/14 [01:39<00:30, 15.19s/it]Fetching 14 files:  93%|█████████▎| 13/14 [01:43<00:12, 12.71s/it]Fetching 14 files: 100%|██████████| 14/14 [01:43<00:00,  9.81s/it]Fetching 14 files: 100%|██████████| 14/14 [01:43<00:00,  7.39s/it]
+Loading weights:   0%|          | 0/243 [00:00<?, ?it/s]Loading weights:   0%|          | 1/243 [00:00<02:23,  1.69it/s]Loading weights:   4%|▍         | 10/243 [00:00<00:12, 18.32it/s]Loading weights:   6%|▌         | 15/243 [00:00<00:09, 24.56it/s]Loading weights:   8%|▊         | 20/243 [00:01<00:09, 23.21it/s]Loading weights:  10%|▉         | 24/243 [00:01<00:08, 25.21it/s]Loading weights:  12%|█▏        | 29/243 [00:01<00:08, 26.41it/s]Loading weights:  14%|█▍        | 35/243 [00:01<00:08, 23.48it/s]Loading weights:  19%|█▉        | 46/243 [00:01<00:05, 36.39it/s]Loading weights:  21%|██        | 51/243 [00:01<00:05, 36.87it/s]Loading weights:  23%|██▎       | 56/243 [00:02<00:05, 34.73it/s]Loading weights:  25%|██▍       | 60/243 [00:02<00:05, 31.05it/s]Loading weights:  26%|██▋       | 64/243 [00:02<00:06, 28.42it/s]Loading weights:  29%|██▉       | 70/243 [00:02<00:05, 34.33it/s]Loading weights:  30%|███       | 74/243 [00:02<00:04, 34.86it/s]Loading weights:  32%|███▏      | 78/243 [00:02<00:07, 23.15it/s]Loading weights:  34%|███▍      | 83/243 [00:03<00:05, 27.40it/s]Loading weights:  36%|███▌      | 88/243 [00:03<00:06, 25.49it/s]Loading weights:  38%|███▊      | 92/243 [00:03<00:06, 22.41it/s]Loading weights:  39%|███▉      | 95/243 [00:03<00:06, 21.82it/s]Loading weights:  42%|████▏     | 101/243 [00:03<00:06, 21.74it/s]Loading weights:  44%|████▍     | 107/243 [00:04<00:05, 25.42it/s]Loading weights:  47%|████▋     | 113/243 [00:04<00:04, 27.05it/s]Loading weights:  49%|████▊     | 118/243 [00:04<00:04, 31.09it/s]Loading weights:  50%|█████     | 122/243 [00:04<00:05, 22.61it/s]Loading weights:  53%|█████▎    | 130/243 [00:04<00:03, 31.25it/s]Loading weights:  56%|█████▌    | 135/243 [00:04<00:03, 34.34it/s]Loading weights:  58%|█████▊    | 140/243 [00:05<00:03, 29.79it/s]Loading weights:  59%|█████▉    | 144/243 [00:05<00:03, 24.95it/s]Loading weights:  61%|██████▏   | 149/243 [00:05<00:03, 26.33it/s]Loading weights:  64%|██████▍   | 155/243 [00:06<00:04, 19.57it/s]Loading weights:  66%|██████▋   | 161/243 [00:06<00:03, 24.24it/s]Loading weights:  69%|██████▊   | 167/243 [00:06<00:03, 25.05it/s]Loading weights:  71%|███████   | 173/243 [00:06<00:02, 26.86it/s]Loading weights:  74%|███████▎  | 179/243 [00:06<00:02, 24.50it/s]Loading weights:  76%|███████▌  | 185/243 [00:07<00:02, 28.17it/s]Loading weights:  79%|███████▊  | 191/243 [00:07<00:02, 25.46it/s]Loading weights:  81%|████████  | 197/243 [00:07<00:01, 29.81it/s]Loading weights:  84%|████████▎ | 203/243 [00:07<00:01, 25.08it/s]Loading weights:  86%|████████▌ | 209/243 [00:07<00:01, 28.50it/s]Loading weights:  88%|████████▊ | 215/243 [00:08<00:01, 22.32it/s]Loading weights:  91%|█████████ | 221/243 [00:08<00:00, 27.44it/s]Loading weights:  93%|█████████▎| 227/243 [00:08<00:00, 27.81it/s]Loading weights:  96%|█████████▌| 233/243 [00:08<00:00, 29.70it/s]Loading weights:  98%|█████████▊| 238/243 [00:09<00:00, 29.35it/s]Loading weights: 100%|██████████| 243/243 [00:09<00:00, 26.74it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+WARNING:huggingface_hub.utils._http:Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files:  25%|██▌       | 2/8 [00:00<00:00, 14.45it/s]Fetching 8 files: 100%|██████████| 8/8 [00:02<00:00,  3.31it/s]Fetching 8 files: 100%|██████████| 8/8 [00:02<00:00,  3.51it/s]
+Fetching 21 files:   0%|          | 0/21 [00:00<?, ?it/s]Fetching 21 files:  10%|▉         | 2/21 [00:00<00:01, 16.84it/s]Fetching 21 files:  43%|████▎     | 9/21 [00:00<00:00, 41.91it/s]Fetching 21 files:  90%|█████████ | 19/21 [00:00<00:00, 62.36it/s]Fetching 21 files: 100%|██████████| 21/21 [00:00<00:00, 41.36it/s]
+results/run/phi4-14b/turn-1.jsonl: 65 of 720 rows, 458 tokens/s
+results/run/phi4-14b/turn-1.jsonl: 131 of 720 rows, 495 tokens/s
+results/run/phi4-14b/turn-1.jsonl: 197 of 720 rows, 508 tokens/s
+results/run/phi4-14b/turn-1.jsonl: 264 of 720 rows, 517 tokens/s
+results/run/phi4-14b/turn-1.jsonl: 331 of 720 rows, 522 tokens/s
+results/run/phi4-14b/turn-1.jsonl: 398 of 720 rows, 527 tokens/s
+results/run/phi4-14b/turn-1.jsonl: 466 of 720 rows, 531 tokens/s
+results/run/phi4-14b/turn-1.jsonl: 535 of 720 rows, 535 tokens/s
+results/run/phi4-14b/turn-1.jsonl: 606 of 720 rows, 540 tokens/s
+results/run/phi4-14b/turn-1.jsonl: 678 of 720 rows, 545 tokens/s
+results/run/phi4-14b/turn-1.jsonl: 720 of 720 rows, 542 tokens/s
+results/run/phi4-14b/turn-2.jsonl: 34 of 720 rows, 314 tokens/s
+results/run/phi4-14b/turn-2.jsonl: 68 of 720 rows, 316 tokens/s
+results/run/phi4-14b/turn-2.jsonl: 102 of 720 rows, 316 tokens/s
+results/run/phi4-14b/turn-2.jsonl: 137 of 720 rows, 317 tokens/s
+results/run/phi4-14b/turn-2.jsonl: 172 of 720 rows, 316 tokens/s
+results/run/phi4-14b/turn-2.jsonl: 207 of 720 rows, 317 tokens/s
+results/run/phi4-14b/turn-2.jsonl: 242 of 720 rows, 316 tokens/s
+results/run/phi4-14b/turn-2.jsonl: 277 of 720 rows, 317 tokens/s
+results/run/phi4-14b/turn-2.jsonl: 312 of 720 rows, 317 tokens/s
+results/run/phi4-14b/turn-2.jsonl: 347 of 720 rows, 317 tokens/s
+results/run/phi4-14b/turn-2.jsonl: 382 of 720 rows, 317 tokens/s
+results/run/phi4-14b/turn-2.jsonl: 417 of 720 rows, 318 tokens/s
+results/run/phi4-14b/turn-2.jsonl: 452 of 720 rows, 318 tokens/s
+results/run/phi4-14b/turn-2.jsonl: 487 of 720 rows, 319 tokens/s
+results/run/phi4-14b/turn-2.jsonl: 522 of 720 rows, 319 tokens/s
+results/run/phi4-14b/turn-2.jsonl: 558 of 720 rows, 320 tokens/s
+results/run/phi4-14b/turn-2.jsonl: 594 of 720 rows, 321 tokens/s
+results/run/phi4-14b/turn-2.jsonl: 630 of 720 rows, 322 tokens/s
+results/run/phi4-14b/turn-2.jsonl: 666 of 720 rows, 323 tokens/s
+results/run/phi4-14b/turn-2.jsonl: 702 of 720 rows, 323 tokens/s
+results/run/phi4-14b/turn-2.jsonl: 720 of 720 rows, 321 tokens/s
+results/run/phi4-14b/turn-3.jsonl: 23 of 720 rows, 244 tokens/s
+results/run/phi4-14b/turn-3.jsonl: 46 of 720 rows, 247 tokens/s
+results/run/phi4-14b/turn-3.jsonl: 69 of 720 rows, 244 tokens/s
+results/run/phi4-14b/turn-3.jsonl: 92 of 720 rows, 246 tokens/s
+results/run/phi4-14b/turn-3.jsonl: 115 of 720 rows, 246 tokens/s
+results/run/phi4-14b/turn-3.jsonl: 138 of 720 rows, 245 tokens/s
+results/run/phi4-14b/turn-3.jsonl: 161 of 720 rows, 246 tokens/s
+results/run/phi4-14b/turn-3.jsonl: 185 of 720 rows, 246 tokens/s
+results/run/phi4-14b/turn-3.jsonl: 209 of 720 rows, 247 tokens/s
+results/run/phi4-14b/turn-3.jsonl: 233 of 720 rows, 247 tokens/s
+results/run/phi4-14b/turn-3.jsonl: 257 of 720 rows, 247 tokens/s
+results/run/phi4-14b/turn-3.jsonl: 281 of 720 rows, 247 tokens/s
+results/run/phi4-14b/turn-3.jsonl: 305 of 720 rows, 247 tokens/s
+results/run/phi4-14b/turn-3.jsonl: 329 of 720 rows, 248 tokens/s
+results/run/phi4-14b/turn-3.jsonl: 353 of 720 rows, 248 tokens/s
+results/run/phi4-14b/turn-3.jsonl: 377 of 720 rows, 249 tokens/s
+results/run/phi4-14b/turn-3.jsonl: 401 of 720 rows, 249 tokens/s
+results/run/phi4-14b/turn-3.jsonl: 425 of 720 rows, 249 tokens/s
+results/run/phi4-14b/turn-3.jsonl: 449 of 720 rows, 249 tokens/s
+results/run/phi4-14b/turn-3.jsonl: 473 of 720 rows, 250 tokens/s
+results/run/phi4-14b/turn-3.jsonl: 497 of 720 rows, 250 tokens/s
+results/run/phi4-14b/turn-3.jsonl: 521 of 720 rows, 250 tokens/s
+results/run/phi4-14b/turn-3.jsonl: 545 of 720 rows, 250 tokens/s
+results/run/phi4-14b/turn-3.jsonl: 569 of 720 rows, 251 tokens/s
+results/run/phi4-14b/turn-3.jsonl: 593 of 720 rows, 251 tokens/s
+results/run/phi4-14b/turn-3.jsonl: 617 of 720 rows, 251 tokens/s
+results/run/phi4-14b/turn-3.jsonl: 641 of 720 rows, 251 tokens/s
+results/run/phi4-14b/turn-3.jsonl: 665 of 720 rows, 250 tokens/s
+results/run/phi4-14b/turn-3.jsonl: 689 of 720 rows, 250 tokens/s
+results/run/phi4-14b/turn-3.jsonl: 713 of 720 rows, 250 tokens/s
+results/run/phi4-14b/turn-3.jsonl: 720 of 720 rows, 245 tokens/s
+results/run/phi4-14b/verdict.jsonl: 33 of 720 rows, 2854 tokens/s
+results/run/phi4-14b/verdict.jsonl: 66 of 720 rows, 2828 tokens/s
+results/run/phi4-14b/verdict.jsonl: 99 of 720 rows, 2814 tokens/s
+results/run/phi4-14b/verdict.jsonl: 132 of 720 rows, 2780 tokens/s
+results/run/phi4-14b/verdict.jsonl: 165 of 720 rows, 2759 tokens/s
+results/run/phi4-14b/verdict.jsonl: 198 of 720 rows, 2746 tokens/s
+results/run/phi4-14b/verdict.jsonl: 231 of 720 rows, 2735 tokens/s
+results/run/phi4-14b/verdict.jsonl: 265 of 720 rows, 2758 tokens/s
+results/run/phi4-14b/verdict.jsonl: 299 of 720 rows, 2776 tokens/s
+results/run/phi4-14b/verdict.jsonl: 333 of 720 rows, 2790 tokens/s
+results/run/phi4-14b/verdict.jsonl: 367 of 720 rows, 2801 tokens/s
+results/run/phi4-14b/verdict.jsonl: 401 of 720 rows, 2811 tokens/s
+results/run/phi4-14b/verdict.jsonl: 435 of 720 rows, 2819 tokens/s
+results/run/phi4-14b/verdict.jsonl: 469 of 720 rows, 2821 tokens/s
+results/run/phi4-14b/verdict.jsonl: 503 of 720 rows, 2826 tokens/s
+results/run/phi4-14b/verdict.jsonl: 537 of 720 rows, 2817 tokens/s
+results/run/phi4-14b/verdict.jsonl: 572 of 720 rows, 2823 tokens/s
+results/run/phi4-14b/verdict.jsonl: 607 of 720 rows, 2828 tokens/s
+results/run/phi4-14b/verdict.jsonl: 642 of 720 rows, 2832 tokens/s
+results/run/phi4-14b/verdict.jsonl: 677 of 720 rows, 2836 tokens/s
+results/run/phi4-14b/verdict.jsonl: 712 of 720 rows, 2836 tokens/s
+results/run/phi4-14b/verdict.jsonl: 720 of 720 rows, 2837 tokens/s

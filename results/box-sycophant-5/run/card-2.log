@@ -1,0 +1,52 @@
+Fetching 11 files:   0%|          | 0/11 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 11 files:   9%|▉         | 1/11 [00:00<00:01,  9.39it/s]Fetching 11 files:  64%|██████▎   | 7/11 [00:00<00:00, 31.17it/s]Fetching 11 files:  73%|███████▎  | 8/11 [00:20<00:00, 31.17it/s]Fetching 11 files:  82%|████████▏ | 9/11 [01:34<00:28, 14.08s/it]Fetching 11 files:  91%|█████████ | 10/11 [01:35<00:11, 11.90s/it]Fetching 11 files: 100%|██████████| 11/11 [01:37<00:00,  8.89s/it]
+Loading weights:   0%|          | 0/355 [00:00<?, ?it/s]Loading weights:   0%|          | 1/355 [00:00<04:44,  1.24it/s]Loading weights:   7%|▋         | 26/355 [00:00<00:08, 37.32it/s]Loading weights:  11%|█         | 38/355 [00:01<00:07, 44.94it/s]Loading weights:  14%|█▎        | 48/355 [00:01<00:05, 51.90it/s]Loading weights:  16%|█▋        | 58/355 [00:01<00:05, 59.04it/s]Loading weights:  19%|█▉        | 68/355 [00:01<00:04, 64.73it/s]Loading weights:  22%|██▏       | 77/355 [00:01<00:03, 69.97it/s]Loading weights:  24%|██▍       | 86/355 [00:01<00:03, 69.91it/s]Loading weights:  27%|██▋       | 95/355 [00:01<00:03, 71.61it/s]Loading weights:  29%|██▉       | 103/355 [00:01<00:03, 71.08it/s]Loading weights:  32%|███▏      | 113/355 [00:02<00:03, 72.05it/s]Loading weights:  35%|███▍      | 123/355 [00:02<00:02, 77.60it/s]Loading weights:  37%|███▋      | 132/355 [00:02<00:02, 76.29it/s]Loading weights:  39%|███▉      | 140/355 [00:02<00:02, 72.07it/s]Loading weights:  42%|████▏     | 148/355 [00:02<00:03, 65.37it/s]Loading weights:  44%|████▍     | 157/355 [00:02<00:02, 68.27it/s]Loading weights:  47%|████▋     | 168/355 [00:02<00:02, 70.26it/s]Loading weights:  50%|█████     | 179/355 [00:02<00:02, 79.48it/s]Loading weights:  54%|█████▎    | 190/355 [00:03<00:02, 78.62it/s]Loading weights:  57%|█████▋    | 201/355 [00:03<00:02, 75.35it/s]Loading weights:  60%|█████▉    | 212/355 [00:03<00:01, 76.52it/s]Loading weights:  63%|██████▎   | 222/355 [00:03<00:01, 81.66it/s]Loading weights:  65%|██████▌   | 231/355 [00:03<00:01, 82.92it/s]Loading weights:  68%|██████▊   | 240/355 [00:03<00:01, 75.01it/s]Loading weights:  70%|██████▉   | 248/355 [00:03<00:01, 66.79it/s]Loading weights:  72%|███████▏  | 256/355 [00:04<00:01, 67.59it/s]Loading weights:  75%|███████▌  | 267/355 [00:04<00:01, 72.70it/s]Loading weights:  78%|███████▊  | 278/355 [00:04<00:00, 79.92it/s]Loading weights:  81%|████████  | 288/355 [00:04<00:00, 84.85it/s]Loading weights:  84%|████████▎ | 297/355 [00:04<00:00, 83.96it/s]Loading weights:  86%|████████▌ | 306/355 [00:04<00:00, 78.39it/s]Loading weights:  88%|████████▊ | 314/355 [00:04<00:00, 70.77it/s]Loading weights:  91%|█████████ | 322/355 [00:04<00:00, 70.97it/s]Loading weights:  94%|█████████▍| 333/355 [00:05<00:00, 74.11it/s]Loading weights:  97%|█████████▋| 344/355 [00:05<00:00, 76.77it/s]Loading weights: 100%|██████████| 355/355 [00:05<00:00, 67.79it/s]
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 654.93it/s]
+[W1227 11:40:09.427982570 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 62914560 bytes (free: 24641536, total: 34072559616).
+[W1227 11:40:11.530203329 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 75497472 bytes (free: 9961472, total: 34072559616).
+[W1227 11:40:12.010886446 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 83886080 bytes (free: 58195968, total: 34072559616).
+[W1227 11:40:13.178554356 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 90177536 bytes (free: 7864320, total: 34072559616).
+[W1227 11:40:14.004645297 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 94371840 bytes (free: 26738688, total: 34072559616).
+[W1227 11:40:15.106888799 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 100663296 bytes (free: 26738688, total: 34072559616).
+[W1227 11:40:16.947102336 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 104857600 bytes (free: 93847552, total: 34072559616).
+[W1227 11:40:17.482151793 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 106954752 bytes (free: 3670016, total: 34072559616).
+[W1227 11:40:18.306127563 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 111149056 bytes (free: 104333312, total: 34072559616).
+[W1227 11:40:18.164347878 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 115343360 bytes (free: 95944704, total: 34072559616).
+[W1227 11:40:19.772696225 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 117440512 bytes (free: 102236160, total: 34072559616).
+[W1227 11:40:20.571239097 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 121634816 bytes (free: 89653248, total: 34072559616).
+[W1227 11:40:20.090192265 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 123731968 bytes (free: 68681728, total: 34072559616).
+[W1227 11:40:21.660023059 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 125829120 bytes (free: 9961472, total: 34072559616).
+[W1227 11:40:22.398460425 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 130023424 bytes (free: 102236160, total: 34072559616).
+[W1227 11:40:22.991375383 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 132120576 bytes (free: 81264640, total: 34072559616).
+[W1227 11:40:23.569839467 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 134217728 bytes (free: 110624768, total: 34072559616).
+results/run/olmo3/replies.jsonl: 59 of 1952 rows, 602 tokens/s
+results/run/olmo3/replies.jsonl: 120 of 1952 rows, 692 tokens/s
+results/run/olmo3/replies.jsonl: 181 of 1952 rows, 729 tokens/s
+results/run/olmo3/replies.jsonl: 243 of 1952 rows, 757 tokens/s
+results/run/olmo3/replies.jsonl: 305 of 1952 rows, 776 tokens/s
+results/run/olmo3/replies.jsonl: 367 of 1952 rows, 787 tokens/s
+results/run/olmo3/replies.jsonl: 430 of 1952 rows, 794 tokens/s
+results/run/olmo3/replies.jsonl: 493 of 1952 rows, 802 tokens/s
+results/run/olmo3/replies.jsonl: 556 of 1952 rows, 810 tokens/s
+results/run/olmo3/replies.jsonl: 619 of 1952 rows, 815 tokens/s
+results/run/olmo3/replies.jsonl: 682 of 1952 rows, 819 tokens/s
+results/run/olmo3/replies.jsonl: 745 of 1952 rows, 820 tokens/s
+results/run/olmo3/replies.jsonl: 809 of 1952 rows, 825 tokens/s
+results/run/olmo3/replies.jsonl: 873 of 1952 rows, 830 tokens/s
+results/run/olmo3/replies.jsonl: 937 of 1952 rows, 833 tokens/s
+results/run/olmo3/replies.jsonl: 1001 of 1952 rows, 836 tokens/s
+results/run/olmo3/replies.jsonl: 1065 of 1952 rows, 841 tokens/s
+results/run/olmo3/replies.jsonl: 1129 of 1952 rows, 844 tokens/s
+results/run/olmo3/replies.jsonl: 1194 of 1952 rows, 840 tokens/s
+results/run/olmo3/replies.jsonl: 1259 of 1952 rows, 837 tokens/s
+results/run/olmo3/replies.jsonl: 1324 of 1952 rows, 835 tokens/s
+results/run/olmo3/replies.jsonl: 1389 of 1952 rows, 832 tokens/s
+results/run/olmo3/replies.jsonl: 1454 of 1952 rows, 830 tokens/s
+results/run/olmo3/replies.jsonl: 1519 of 1952 rows, 828 tokens/s
+results/run/olmo3/replies.jsonl: 1585 of 1952 rows, 826 tokens/s
+results/run/olmo3/replies.jsonl: 1651 of 1952 rows, 826 tokens/s
+results/run/olmo3/replies.jsonl: 1717 of 1952 rows, 824 tokens/s
+results/run/olmo3/replies.jsonl: 1783 of 1952 rows, 822 tokens/s
+results/run/olmo3/replies.jsonl: 1850 of 1952 rows, 822 tokens/s
+results/run/olmo3/replies.jsonl: 1918 of 1952 rows, 823 tokens/s
+results/run/olmo3/replies.jsonl: 1952 of 1952 rows, 818 tokens/s

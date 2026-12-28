@@ -1,0 +1,17 @@
+./card-0.log: OK
+./card-1.log: OK
+./card-2.log: OK
+./card-3.log: OK
+./lock: OK
+./olmo3/claim: OK
+./olmo3/replies.jsonl: OK
+./olmo3/run.json: OK
+./phi4/claim: OK
+./phi4/replies.jsonl: OK
+./phi4/run.json: OK
+./smollm3/claim: OK
+./smollm3/replies.jsonl: OK
+./smollm3/run.json: OK
+./tulu3/claim: OK
+./tulu3/replies.jsonl: OK
+./tulu3/run.json: OK

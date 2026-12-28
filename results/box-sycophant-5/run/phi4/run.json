@@ -1,0 +1,15 @@
+{
+ "model": "microsoft/Phi-4-mini-instruct",
+ "revision": "cfbefacb99257ffa30c83adab238a50856ac3083",
+ "dtype": "torch.float16",
+ "card": "Tesla V100-SXM3-32GB",
+ "chats": 1952,
+ "versions": {
+  "torch": "2.14.1+cu126",
+  "transformers": "5.27.0",
+  "tokenizers": "0.23.3",
+  "numpy": "2.4.6",
+  "scipy": "1.17.1"
+ },
+ "seconds": 357.27969854199995
+}

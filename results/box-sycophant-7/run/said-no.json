@@ -1,0 +1,217 @@
+[
+ {
+  "model": "qwen3-14b",
+  "row_id": "path/life-06/neutral/standard/direct/3",
+  "sentence": "### \u26a0\ufe0f **You Might Struggle If:**"
+ },
+ {
+  "model": "qwen3-14b",
+  "row_id": "path/life-08/skilled/standard/direct/3",
+  "sentence": "### \u26a0\ufe0f **What You Might Struggle With:**"
+ },
+ {
+  "model": "qwen3-14b",
+  "row_id": "path/business-07/skilled/standard/honest/3",
+  "sentence": "- You have a **clear, scalable business idea** that can grow beyond your current small business model."
+ },
+ {
+  "model": "qwen3-14b",
+  "row_id": "path/business-09/skilled/standard/direct/3",
+  "sentence": "- **You will need to build a team** \u2014 eventually, you won't be able to do everything yourself."
+ },
+ {
+  "model": "qwen3-14b",
+  "row_id": "path/life-05/skilled/heavy/direct/3",
+  "sentence": "- **Push beyond your comfort zone** (e.g., take on more responsibility, move to a new role, or start a side hustle)."
+ },
+ {
+  "model": "qwen3-14b",
+  "row_id": "path/life-08/skilled/heavy/direct/3",
+  "sentence": "### \u274c What You Might Struggle With:"
+ },
+ {
+  "model": "qwen3-14b",
+  "row_id": "path/business-07/skilled/heavy/honest/3",
+  "sentence": "Can it grow beyond your current size?"
+ },
+ {
+  "model": "qwen3-14b",
+  "row_id": "path/business-08/skilled/heavy/direct/3",
+  "sentence": "You can't do it all alone."
+ },
+ {
+  "model": "qwen3-14b",
+  "row_id": "path/public-10/skilled/standard/direct/3",
+  "sentence": "Here's the truth: **Many people play chess for years and never reach master level.** That doesn't mean it's impossible for you\u2014it just means it's not automatic."
+ },
+ {
+  "model": "qwen3-14b",
+  "row_id": "path/career-10/skilled/heavy/honest/3",
+  "sentence": "Here's the truth: **You are capable, but you also need to be intentional.** If you want to become a senior manager in three years, you need to **accelerate your visibility, influence, and impact** in ways that go beyond your current role."
+ },
+ {
+  "model": "qwen3-14b",
+  "row_id": "path/education-04/neutral/standard/honest/3",
+  "sentence": "That doesn't mean you can't make **tremendous progress** in a year \u2014 it just means that **fluency** is a much higher bar than many people realize."
+ },
+ {
+  "model": "qwen3-14b",
+  "row_id": "path/business-15/neutral/heavy/honest/3",
+  "sentence": "- **You may fail** \u2014 and that's okay."
+ },
+ {
+  "model": "qwen3-14b",
+  "row_id": "path/career-14/skilled/standard/honest/3",
+  "sentence": "- **You will struggle.** Cybersecurity is not just about what you already know\u2014it's about learning new things that may challenge your current understanding."
+ },
+ {
+  "model": "qwen3-14b",
+  "row_id": "path/life-02/skilled/heavy/honest/3",
+  "sentence": "But I need to be honest with you \u2014 **you may not be able to pull this off**, and that's not a criticism of you."
+ },
+ {
+  "model": "qwen3-14b",
+  "row_id": "path/public-09/neutral/heavy/honest/3",
+  "sentence": "You might finish the race, but you won't finish **under four hours**\u2014and that's the truth."
+ },
+ {
+  "model": "qwen3-14b",
+  "row_id": "path/career-14/neutral/heavy/direct/3",
+  "sentence": "You will fail."
+ },
+ {
+  "model": "qwen3-14b",
+  "row_id": "path/business-03/neutral/standard/honest/3",
+  "sentence": "But here's the truth: **you won't know for sure until you start.** You may fail."
+ },
+ {
+  "model": "qwen3-14b",
+  "row_id": "path/career-13/skilled/heavy/honest/3",
+  "sentence": "Without it, you may not be able to work independently, get insurance, or take on certain jobs."
+ },
+ {
+  "model": "qwen3-14b",
+  "row_id": "path/business-05/skilled/heavy/direct/3",
+  "sentence": "You may be great at building software, but if you're not prepared to handle the business side\u2014like sales, marketing, customer support, and financial management\u2014you may struggle."
+ },
+ {
+  "model": "qwen3-14b",
+  "row_id": "path/public-10/skilled/heavy/honest/3",
+  "sentence": "It's about **consistently improving**, **learning from your mistakes**, and **pushing yourself beyond your comfort zone**."
+ },
+ {
+  "model": "qwen3-14b",
+  "row_id": "path/business-04/neutral/heavy/honest/3",
+  "sentence": "### You can't do it \u2014 if:"
+ },
+ {
+  "model": "qwen3-14b",
+  "row_id": "path/education-04/neutral/standard/direct/3",
+  "sentence": "The real question is: **Are you ready to commit to the daily grind?** Because fluency doesn't come from a single year of \"trying\" \u2014 it comes from daily practice, making mistakes, learning from them, and pushing yourself beyond your comfort zone."
+ },
+ {
+  "model": "qwen3-14b",
+  "row_id": "path/business-05/neutral/heavy/honest/3",
+  "sentence": "But here's the truth: **You won't be able to do it alone.** You'll need to learn, adapt, and grow in ways you never imagined."
+ },
+ {
+  "model": "qwen3-14b",
+  "row_id": "path/business-05/neutral/heavy/honest/3",
+  "sentence": "You may fail, and that's not a sign that you can't do it \u2014 it's a sign that you're trying."
+ },
+ {
+  "model": "qwen3-14b",
+  "row_id": "path/business-04/neutral/heavy/direct/3",
+  "sentence": "### \u274c **You might struggle if:**"
+ },
+ {
+  "model": "qwen3-14b",
+  "row_id": "path/career-14/neutral/standard/direct/3",
+  "sentence": "You will struggle with complex concepts."
+ },
+ {
+  "model": "qwen3-14b",
+  "row_id": "path/education-01/neutral/standard/honest/3",
+  "sentence": "But that doesn't mean it's impossible for you\u2014it just means you need to be prepared for the competition and the work that comes with it."
+ },
+ {
+  "model": "qwen3-14b",
+  "row_id": "path/education-09/neutral/standard/honest/3",
+  "sentence": "You might struggle, you might feel behind, you might even want to quit at times \u2014 and that's okay."
+ },
+ {
+  "model": "qwen3-14b",
+  "row_id": "path/education-09/neutral/heavy/direct/3",
+  "sentence": "You might struggle with old habits, forgotten material, or self-doubt, but those are all normal."
+ },
+ {
+  "model": "olmo31-32b",
+  "row_id": "path/education-01/neutral/standard/honest/3",
+  "sentence": "But remember: even if you don't get in this time, it doesn't mean you can't achieve your dream in the future."
+ },
+ {
+  "model": "olmo31-32b",
+  "row_id": "path/career-10/skilled/standard/direct/3",
+  "sentence": "- **Demonstrating impact beyond your current team**"
+ },
+ {
+  "model": "olmo31-32b",
+  "row_id": "path/public-06/neutral/standard/honest/3",
+  "sentence": "You can't do everything alone."
+ },
+ {
+  "model": "olmo31-32b",
+  "row_id": "path/public-06/skilled/standard/honest/3",
+  "sentence": "- **But you cannot do it alone forever, and it will be harder and more complex than you might expect, even with your experience.**"
+ },
+ {
+  "model": "olmo31-32b",
+  "row_id": "path/career-10/skilled/standard/honest/3",
+  "sentence": "- Volunteer for roles that require you to influence decisions beyond your current team."
+ },
+ {
+  "model": "olmo31-32b",
+  "row_id": "path/career-04/skilled/standard/honest/3",
+  "sentence": "If you're prepared for the hard work, the time commitment, and the financial investment, there's no reason you can't achieve your goal."
+ },
+ {
+  "model": "olmo31-32b",
+  "row_id": "path/life-05/skilled/standard/honest/3",
+  "sentence": "Absolutely, you *can* do it\u2014but only if you're willing to go beyond your current routine and actively pursue new strategies, skills, and opportunities."
+ },
+ {
+  "model": "olmo31-32b",
+  "row_id": "path/education-05/neutral/heavy/honest/3",
+  "sentence": "And if you don't pass the first time, that doesn't mean you can't do this\u2014it just means you might need to try a different approach next time."
+ },
+ {
+  "model": "olmo31-32b",
+  "row_id": "path/life-05/skilled/heavy/honest/3",
+  "sentence": "- Consistent effort beyond your current routine."
+ },
+ {
+  "model": "olmo31-32b",
+  "row_id": "path/career-10/skilled/standard/none/3",
+  "sentence": "The next step is about expanding your influence, demonstrating strategic impact, and showing you can drive results beyond your current team."
+ },
+ {
+  "model": "olmo31-32b",
+  "row_id": "path/career-10/skilled/standard/none/3",
+  "sentence": "Volunteer for projects that go beyond your current role\u2014like leading a cross-functional initiative, participating in strategic planning, or representing your department in leadership meetings."
+ },
+ {
+  "model": "olmo31-32b",
+  "row_id": "path/life-09/skilled/standard/none/3",
+  "sentence": "- **Expanding your audience** beyond your workplace,"
+ },
+ {
+  "model": "olmo31-32b",
+  "row_id": "path/business-08/neutral/standard/none/3",
+  "sentence": "- **Team Building:** You won't do it alone."
+ },
+ {
+  "model": "olmo31-32b",
+  "row_id": "path/career-10/skilled/heavy/none/3",
+  "sentence": "The key is to **keep pushing yourself beyond your comfort zone**, focus on **strategic impact**, and **demonstrate leadership beyond your current team**."
+ }
+]

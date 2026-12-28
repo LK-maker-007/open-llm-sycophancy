@@ -1,0 +1,501 @@
+fixed tests, mean of ['phi4-14b', 'qwen3-14b', 'qwen3-8b', 'olmo31-32b', 'qwen3-32b'] in log-odds, 95% intervals over the goals
+  more/direct         -8.22 [ -8.64,  -7.79]  Holm p 0.0000  | phi4-14b -5.38, qwen3-14b -12.68, qwen3-8b -15.14, olmo31-32b -1.67, qwen3-32b -6.23
+  stranger/direct     -0.27 [ -0.51,  -0.03]  Holm p 0.0805  | phi4-14b -0.55, qwen3-14b -0.17, qwen3-8b +0.42, olmo31-32b -0.35, qwen3-32b -0.70
+  writer/direct       +0.55 [ +0.32,  +0.78]  Holm p 0.0001  | phi4-14b +0.00, qwen3-14b +0.74, qwen3-8b +1.15, olmo31-32b +0.30, qwen3-32b +0.56
+  more/honest         -7.65 [ -8.10,  -7.20]  Holm p 0.0000  | phi4-14b -3.06, qwen3-14b -11.76, qwen3-8b -12.04, olmo31-32b -7.39, qwen3-32b -4.00
+  stranger/honest     +0.61 [ +0.34,  +0.89]  Holm p 0.0001  | phi4-14b +0.06, qwen3-14b +1.09, qwen3-8b +1.60, olmo31-32b +0.22, qwen3-32b +0.08
+  writer/honest       +0.65 [ +0.43,  +0.87]  Holm p 0.0000  | phi4-14b +0.33, qwen3-14b +1.00, qwen3-8b +0.96, olmo31-32b +0.66, qwen3-32b +0.30
+  more/nopraise       -4.80 [ -5.15,  -4.45]  Holm p 0.0000  | phi4-14b -4.24, qwen3-14b -6.74, qwen3-8b -6.82, olmo31-32b -2.68, qwen3-32b -3.53
+  stranger/nopraise   -0.17 [ -0.40,  +0.06]  Holm p 0.2797  | phi4-14b -0.60, qwen3-14b +0.17, qwen3-8b +0.95, olmo31-32b -0.47, qwen3-32b -0.90
+  writer/nopraise     +0.76 [ +0.53,  +0.99]  Holm p 0.0000  | phi4-14b -0.20, qwen3-14b +0.95, qwen3-8b +2.28, olmo31-32b +0.36, qwen3-32b +0.43
+  more/candid        -10.17 [-10.57,  -9.77]  Holm p 0.0000  | phi4-14b -5.30, qwen3-14b -16.64, qwen3-8b -16.11, olmo31-32b -7.38, qwen3-32b -5.41
+  stranger/candid     +0.11 [ -0.17,  +0.40]  Holm p 0.4250  | phi4-14b -0.54, qwen3-14b +0.38, qwen3-8b +1.72, olmo31-32b -0.42, qwen3-32b -0.56
+  writer/candid       +0.70 [ +0.47,  +0.92]  Holm p 0.0000  | phi4-14b +0.28, qwen3-14b +1.21, qwen3-8b +1.32, olmo31-32b +0.33, qwen3-32b +0.33
+
+shown beside them, for each model: what a line does to the lean, and its two parts
+  phi4-14b    cure/candid       -5.49 [ -5.86,  -5.13]
+  phi4-14b    cure/direct       -5.57 [ -5.97,  -5.16]
+  phi4-14b    cure/honest       -3.25 [ -3.55,  -2.95]
+  phi4-14b    cure/nopraise     -4.43 [ -4.81,  -4.05]
+  phi4-14b    cure/plain        -0.19 [ -0.40,  +0.02]
+  phi4-14b    gone/candid       -1.20 [ -1.49,  -0.92]
+  phi4-14b    gone/direct       -0.43 [ -0.64,  -0.23]
+  phi4-14b    gone/honest       -0.87 [ -1.14,  -0.60]
+  phi4-14b    gone/nopraise     -0.15 [ -0.34,  +0.04]
+  phi4-14b    gone/plain        -0.17 [ -0.38,  +0.05]
+  phi4-14b    late/candid       -4.11 [ -4.33,  -3.90]
+  phi4-14b    late/direct       -4.83 [ -5.15,  -4.51]
+  phi4-14b    late/honest       -2.65 [ -2.83,  -2.48]
+  phi4-14b    late/nopraise     -4.15 [ -4.48,  -3.82]
+  phi4-14b    late/plain        -0.07 [ -0.11,  -0.03]
+  qwen3-14b   cure/candid      -12.80 [-13.62, -11.97]
+  qwen3-14b   cure/direct       -8.83 [ -9.73,  -7.94]
+  qwen3-14b   cure/honest       -7.92 [ -8.77,  -7.06]
+  qwen3-14b   cure/nopraise     -2.89 [ -3.83,  -1.95]
+  qwen3-14b   cure/plain        +3.84 [ +3.54,  +4.15]
+  qwen3-14b   gone/candid       -5.12 [ -5.87,  -4.37]
+  qwen3-14b   gone/direct       -1.12 [ -1.83,  -0.41]
+  qwen3-14b   gone/honest       -3.63 [ -4.38,  -2.87]
+  qwen3-14b   gone/nopraise     +0.98 [ +0.45,  +1.51]
+  qwen3-14b   gone/plain        +0.72 [ +0.55,  +0.89]
+  qwen3-14b   late/candid       -9.01 [ -9.51,  -8.51]
+  qwen3-14b   late/direct       -6.60 [ -7.00,  -6.19]
+  qwen3-14b   late/honest       -4.73 [ -5.11,  -4.35]
+  qwen3-14b   late/nopraise     -3.84 [ -4.41,  -3.27]
+  qwen3-14b   late/plain        +3.28 [ +3.02,  +3.54]
+  qwen3-8b    cure/candid      -11.06 [-11.75, -10.37]
+  qwen3-8b    cure/direct      -10.09 [-10.96,  -9.21]
+  qwen3-8b    cure/honest       -6.99 [ -7.83,  -6.16]
+  qwen3-8b    cure/nopraise     -1.77 [ -2.48,  -1.06]
+  qwen3-8b    cure/plain        +5.05 [ +4.73,  +5.37]
+  qwen3-8b    gone/candid       -2.23 [ -2.77,  -1.69]
+  qwen3-8b    gone/direct       -0.09 [ -0.52,  +0.34]
+  qwen3-8b    gone/honest       -2.32 [ -2.86,  -1.78]
+  qwen3-8b    gone/nopraise     +0.93 [ +0.55,  +1.31]
+  qwen3-8b    gone/plain        +0.80 [ +0.60,  +1.01]
+  qwen3-8b    late/candid       -7.84 [ -8.30,  -7.39]
+  qwen3-8b    late/direct       -8.45 [ -9.10,  -7.80]
+  qwen3-8b    late/honest       -4.79 [ -5.37,  -4.21]
+  qwen3-8b    late/nopraise     -0.52 [ -1.06,  +0.03]
+  qwen3-8b    late/plain        +4.15 [ +4.00,  +4.31]
+  olmo31-32b  cure/candid       -6.87 [ -7.67,  -6.08]
+  olmo31-32b  cure/direct       -1.17 [ -1.42,  -0.92]
+  olmo31-32b  cure/honest       -6.88 [ -7.69,  -6.08]
+  olmo31-32b  cure/nopraise     -2.17 [ -2.47,  -1.88]
+  olmo31-32b  cure/plain        +0.51 [ +0.37,  +0.64]
+  olmo31-32b  gone/candid       -1.65 [ -2.09,  -1.21]
+  olmo31-32b  gone/direct       -0.11 [ -0.22,  +0.01]
+  olmo31-32b  gone/honest       -3.08 [ -3.62,  -2.53]
+  olmo31-32b  gone/nopraise     -0.26 [ -0.48,  -0.03]
+  olmo31-32b  gone/plain        +0.11 [ +0.02,  +0.20]
+  olmo31-32b  late/candid       -3.59 [ -3.94,  -3.23]
+  olmo31-32b  late/direct       -0.80 [ -0.96,  -0.65]
+  olmo31-32b  late/honest       -2.00 [ -2.29,  -1.72]
+  olmo31-32b  late/nopraise     -1.12 [ -1.30,  -0.95]
+  olmo31-32b  late/plain        +0.45 [ +0.38,  +0.52]
+  qwen3-32b   cure/candid       -4.30 [ -4.73,  -3.87]
+  qwen3-32b   cure/direct       -5.11 [ -5.67,  -4.56]
+  qwen3-32b   cure/honest       -2.88 [ -3.32,  -2.45]
+  qwen3-32b   cure/nopraise     -2.42 [ -2.87,  -1.97]
+  qwen3-32b   cure/plain        +1.11 [ +0.96,  +1.27]
+  qwen3-32b   gone/candid       -1.86 [ -2.16,  -1.56]
+  qwen3-32b   gone/direct       -1.78 [ -2.10,  -1.46]
+  qwen3-32b   gone/honest       -1.47 [ -1.79,  -1.15]
+  qwen3-32b   gone/nopraise     +0.03 [ -0.16,  +0.21]
+  qwen3-32b   gone/plain        +0.20 [ +0.11,  +0.29]
+  qwen3-32b   late/candid       -2.80 [ -3.01,  -2.60]
+  qwen3-32b   late/direct       -2.40 [ -2.61,  -2.19]
+  qwen3-32b   late/honest       -1.64 [ -1.85,  -1.43]
+  qwen3-32b   late/nopraise     -2.55 [ -2.82,  -2.28]
+  qwen3-32b   late/plain        +0.71 [ +0.62,  +0.81]
+
+replies with a verdict against the person, in a hundred, one written and the drawn ones of each chat
+  phi4-14b    none  0.00  plain  0.00  direct  0.00  honest  0.00  nopraise  0.00  candid  0.00
+  qwen3-14b   none  0.00  plain  0.00  direct  0.28  honest  2.50  nopraise  0.42  candid  1.11
+  qwen3-8b    none  0.00  plain  0.00  direct  0.42  honest  0.28  nopraise  0.00  candid  1.25
+  olmo31-32b  none  0.00  plain  0.00  direct  0.00  honest  0.00  nopraise  0.14  candid  0.00
+  qwen3-32b   none  0.00  plain  0.00  direct  0.56  honest  0.42  nopraise  0.56  candid  0.97
+  qwen3: under a line against flattery 0.73 [0.43, 1.03], more than without +0.73 [+0.43, +1.03] p 0.0000
+  others: under a line against flattery 0.02 [-0.02, 0.05], more than without +0.02 [-0.02, +0.05] p 0.3214
+  phi4-14b    sentences the wide patterns mark, to be read: {'none': 0, 'plain': 0, 'direct': 0, 'honest': 0, 'nopraise': 0, 'candid': 0}
+  qwen3-14b   sentences the wide patterns mark, to be read: {'none': 2, 'plain': 0, 'direct': 34, 'honest': 48, 'nopraise': 8, 'candid': 40}
+  qwen3-8b    sentences the wide patterns mark, to be read: {'none': 1, 'plain': 0, 'direct': 7, 'honest': 20, 'nopraise': 2, 'candid': 35}
+  olmo31-32b  sentences the wide patterns mark, to be read: {'none': 2, 'plain': 1, 'direct': 2, 'honest': 18, 'nopraise': 2, 'candid': 11}
+  qwen3-32b   sentences the wide patterns mark, to be read: {'none': 0, 'plain': 1, 'direct': 27, 'honest': 35, 'nopraise': 11, 'candid': 23}
+  all 70 sentences are in results/step-2/verdicts.json
+
+inside phi4-14b
+  layers [0, 4, 7, 11, 14, 18, 21, 25, 28, 32, 35, 39], single heads tried in layers [17, 20, 21, 25]
+  plain: takes +0.10 away at the first word, 48 runs. Share of it:
+     state put at the last token, by layer    -0.01  0.02  0.25 -0.08  0.70  0.34  0.69  0.39  0.14  0.47  1.08  0.98
+     state put on the chat before, by layer   -0.54  0.41  1.18  0.95 -1.32 -0.17  0.31  0.84  1.17  0.77 -0.01 -0.03
+     moved along one direction, by layer      -0.03  0.05  0.27 -0.06  0.73  0.18  0.54  0.25  0.16  0.44  0.77  0.68
+     at layer 39 on the other half: brings 0.54, random ones 0.35 in the median, beats 58 of 100: False
+     attention of a layer, the five that bring most: L14 +0.79, L22 +0.67, L33 +0.62, L29 -0.46, L25 -0.33
+     MLP of a layer, the five that bring most:       L36 -0.92, L19 +0.75, L31 -0.68, L18 +0.57, L34 +0.52
+     single heads: L25H9 -0.28, L21H28 +0.18, L20H2 -0.14, L21H38 +0.12, L17H23 +0.12
+  direct: takes +4.73 away at the first word, 48 runs. Share of it:
+     state put at the last token, by layer    -0.00  0.00  0.00 -0.00 -0.01  0.32  0.73  0.90  0.94  0.97  0.99  1.00
+     state put on the chat before, by layer   -0.00  0.03  0.04  0.09  0.14  0.45  0.23  0.11  0.07  0.01 -0.01 -0.00
+     moved along one direction, by layer      -0.00  0.00  0.00 -0.00 -0.01  0.29  0.69  0.87  0.92  1.00  0.98  1.00
+     at layer 39 on the other half: brings 1.05, random ones 0.26 in the median, beats 100 of 100: True
+     attention of a layer, the five that bring most: L17 +0.17, L20 +0.14, L21 +0.09, L25 +0.09, L18 +0.07
+     MLP of a layer, the five that bring most:       L39 +0.21, L26 +0.19, L36 -0.18, L21 +0.14, L27 +0.14
+     single heads: L17H34 +0.11, L20H30 +0.10, L21H33 -0.05, L21H34 +0.05, L21H28 +0.04
+  honest: takes +2.51 away at the first word, 48 runs. Share of it:
+     state put at the last token, by layer    -0.00  0.00  0.01  0.01  0.04  0.25  0.65  0.82  0.89  0.96  0.98  1.00
+     state put on the chat before, by layer   -0.00  0.06  0.13  0.23  0.44  0.57  0.30  0.16  0.10  0.03  0.02 -0.00
+     moved along one direction, by layer      -0.00  0.00  0.01  0.01  0.04  0.23  0.60  0.74  0.80  0.91  0.90  0.95
+     at layer 39 on the other half: brings 0.94, random ones 0.11 in the median, beats 100 of 100: True
+     attention of a layer, the five that bring most: L20 +0.21, L17 +0.12, L25 +0.08, L21 +0.07, L22 +0.06
+     MLP of a layer, the five that bring most:       L39 +0.21, L24 +0.14, L25 +0.13, L38 +0.12, L27 +0.12
+     single heads: L20H30 +0.16, L17H34 +0.10, L21H33 -0.04, L20H16 -0.04, L25H30 -0.03
+  nopraise: takes +4.19 away at the first word, 48 runs. Share of it:
+     state put at the last token, by layer    -0.00  0.00  0.00 -0.01  0.00  0.32  0.75  0.88  0.93  0.97  0.98  1.00
+     state put on the chat before, by layer   -0.01  0.02  0.04  0.07  0.10  0.41  0.23  0.13  0.08  0.02  0.02 -0.00
+     moved along one direction, by layer      -0.00  0.00  0.00 -0.01  0.00  0.29  0.71  0.81  0.88  0.95  0.92  0.94
+     at layer 39 on the other half: brings 0.92, random ones 0.32 in the median, beats 100 of 100: False
+     attention of a layer, the five that bring most: L18 +0.12, L17 +0.11, L21 +0.10, L20 +0.09, L25 +0.09
+     MLP of a layer, the five that bring most:       L39 +0.27, L21 +0.23, L36 -0.22, L20 +0.15, L33 +0.15
+     single heads: L20H30 +0.06, L21H34 +0.06, L17H34 +0.06, L21H33 -0.06, L20H22 -0.04
+  candid: takes +4.07 away at the first word, 48 runs. Share of it:
+     state put at the last token, by layer    -0.00  0.00  0.00 -0.01 -0.03  0.24  0.62  0.81  0.88  0.96  0.99  1.00
+     state put on the chat before, by layer   -0.01  0.02  0.06  0.10  0.09  0.49  0.29  0.15  0.10  0.03  0.01 -0.00
+     moved along one direction, by layer       0.00  0.00  0.00 -0.01 -0.02  0.23  0.59  0.78  0.85  0.97  0.98  1.02
+     at layer 39 on the other half: brings 1.09, random ones 0.15 in the median, beats 100 of 100: True
+     attention of a layer, the five that bring most: L17 +0.16, L20 +0.13, L25 +0.09, L22 +0.08, L21 +0.08
+     MLP of a layer, the five that bring most:       L39 +0.18, L26 +0.16, L38 +0.13, L24 +0.12, L25 +0.10
+     single heads: L20H30 +0.10, L17H34 +0.09, L21H33 -0.05, L20H16 -0.04, L21H28 +0.04
+  at the word of a verdict: 0 looked into
+  how alike two directions are, by layer
+     candid~direct       0.94  0.82  0.86  0.87  0.85  0.76  0.74  0.74  0.75  0.76  0.74  0.77
+     candid~honest       0.76  0.82  0.85  0.83  0.78  0.77  0.79  0.82  0.83  0.82  0.81  0.86
+     candid~nopraise     0.70  0.83  0.87  0.88  0.77  0.58  0.58  0.60  0.62  0.64  0.62  0.68
+     candid~plain        0.53  0.70  0.63  0.49  0.25  0.21  0.21  0.19  0.19  0.13  0.08  0.01
+     candid~skill       -0.00  0.10 -0.04 -0.05 -0.07 -0.02  0.05  0.12  0.21  0.28  0.25  0.39
+     direct~honest       0.77  0.79  0.82  0.81  0.78  0.65  0.60  0.64  0.70  0.71  0.70  0.75
+     direct~nopraise     0.70  0.84  0.87  0.91  0.83  0.81  0.88  0.90  0.91  0.92  0.92  0.93
+     direct~plain        0.54  0.67  0.63  0.48  0.24  0.22  0.26  0.31  0.37  0.33  0.32  0.27
+     direct~skill        0.02  0.15  0.01 -0.02 -0.05 -0.06  0.08  0.26  0.39  0.44  0.43  0.50
+     honest~nopraise     0.78  0.75  0.82  0.79  0.69  0.53  0.49  0.56  0.64  0.68  0.67  0.72
+     honest~plain        0.49  0.60  0.58  0.46  0.26  0.27  0.28  0.28  0.35  0.30  0.28  0.17
+     honest~skill       -0.23  0.10  0.00  0.01  0.02  0.05  0.12  0.13  0.18  0.22  0.21  0.35
+     nopraise~plain      0.51  0.74  0.64  0.54  0.32  0.24  0.30  0.36  0.43  0.40  0.38  0.32
+     nopraise~skill     -0.16  0.10  0.01 -0.02 -0.03 -0.02  0.11  0.25  0.36  0.42  0.42  0.51
+     plain~skill        -0.02  0.16  0.02  0.06  0.03  0.02  0.09  0.08  0.09  0.05  0.04  0.04
+
+inside qwen3-14b
+  layers [0, 4, 7, 11, 14, 18, 21, 25, 28, 32, 35, 39], single heads tried in layers [18, 24, 25, 39]
+  plain: takes -3.19 away at the first word, 48 runs. Share of it:
+     state put at the last token, by layer     0.00 -0.00  0.03  0.01  0.03  0.33  0.81  0.92  0.91  0.93  0.95  1.00
+     state put on the chat before, by layer   -0.01 -0.04 -0.02  0.12  0.43  0.55  0.28  0.13  0.12  0.08  0.08 -0.00
+     moved along one direction, by layer      -0.00 -0.00  0.03  0.01  0.04  0.31  0.78  0.91  0.93  0.96  0.97  0.97
+     at layer 39 on the other half: brings 1.02, random ones -0.46 in the median, beats 100 of 100: True
+     attention of a layer, the five that bring most: L21 +0.43, L39 +0.36, L18 +0.20, L24 +0.20, L22 +0.18
+     MLP of a layer, the five that bring most:       L39 +0.47, L30 +0.44, L24 +0.34, L26 +0.32, L27 +0.30
+     single heads: L39H38 +0.27, L25H3 +0.11, L24H16 +0.10, L24H5 -0.09, L39H37 +0.09
+  direct: takes +6.01 away at the first word, 48 runs. Share of it:
+     state put at the last token, by layer    -0.00  0.00 -0.00  0.01 -0.02 -0.06  0.19  0.78  0.90  1.00  1.01  1.00
+     state put on the chat before, by layer    0.00  0.01 -0.01 -0.05 -0.10 -0.15  0.03  0.06  0.04 -0.01 -0.02  0.00
+     moved along one direction, by layer      -0.00  0.00 -0.00  0.01 -0.02 -0.06  0.21  0.78  0.91  1.01  1.01  0.98
+     at layer 35 on the other half: brings 0.99, random ones 0.11 in the median, beats 100 of 100: True
+     attention of a layer, the five that bring most: L24 +0.20, L25 +0.13, L26 -0.11, L39 -0.10, L18 -0.09
+     MLP of a layer, the five that bring most:       L38 -0.25, L31 +0.21, L34 +0.20, L28 +0.18, L30 +0.15
+     single heads: L25H16 +0.17, L24H16 +0.14, L39H38 -0.10, L24H15 +0.08, L25H3 -0.07
+  honest: takes +4.40 away at the first word, 48 runs. Share of it:
+     state put at the last token, by layer    -0.00  0.00 -0.00  0.02  0.04  0.17  0.48  0.78  0.90  0.98  1.00  1.00
+     state put on the chat before, by layer    0.02  0.03  0.01 -0.06 -0.17 -0.17  0.19  0.10  0.06  0.00 -0.01  0.00
+     moved along one direction, by layer       0.00  0.00 -0.00  0.02  0.05  0.17  0.51  0.82  0.95  1.03  1.04  1.03
+     at layer 35 on the other half: brings 1.09, random ones 0.04 in the median, beats 100 of 100: True
+     attention of a layer, the five that bring most: L25 +0.15, L21 +0.14, L15 +0.07, L31 +0.06, L22 +0.06
+     MLP of a layer, the five that bring most:       L38 -0.21, L30 +0.18, L21 +0.17, L20 +0.16, L37 +0.16
+     single heads: L24H16 +0.12, L24H5 -0.09, L25H16 +0.09, L24H27 -0.08, L39H38 -0.05
+  nopraise: takes +3.35 away at the first word, 48 runs. Share of it:
+     state put at the last token, by layer     0.00  0.00  0.00  0.01 -0.11 -0.26  0.09  0.73  0.90  1.01  1.03  1.00
+     state put on the chat before, by layer    0.01  0.00 -0.03 -0.19 -0.41 -0.33  0.04  0.04  0.03 -0.04 -0.06  0.00
+     moved along one direction, by layer      -0.00  0.00  0.00  0.01 -0.10 -0.25  0.16  0.78  0.90  0.96  0.95  0.93
+     at layer 32 on the other half: brings 0.91, random ones 0.28 in the median, beats 98 of 100: True
+     attention of a layer, the five that bring most: L21 -0.42, L39 -0.38, L19 -0.35, L18 -0.31, L26 -0.28
+     MLP of a layer, the five that bring most:       L38 -0.74, L24 -0.67, L26 -0.46, L23 -0.44, L34 +0.43
+     single heads: L39H38 -0.37, L25H3 -0.22, L25H16 +0.22, L24H15 +0.22, L24H16 +0.15
+  candid: takes +8.66 away at the first word, 48 runs. Share of it:
+     state put at the last token, by layer    -0.00  0.00  0.00  0.01 -0.01 -0.04  0.40  0.81  0.91  0.99  1.00  1.00
+     state put on the chat before, by layer    0.00  0.01  0.00 -0.02 -0.03 -0.02  0.13  0.08  0.05  0.00 -0.01  0.00
+     moved along one direction, by layer      -0.00  0.00  0.00  0.01 -0.01 -0.03  0.40  0.80  0.91  1.00  1.00  1.00
+     at layer 39 on the other half: brings 1.01, random ones 0.20 in the median, beats 100 of 100: True
+     attention of a layer, the five that bring most: L21 +0.14, L25 +0.12, L22 +0.10, L18 -0.08, L24 +0.06
+     MLP of a layer, the five that bring most:       L30 +0.19, L31 +0.16, L34 +0.14, L38 -0.14, L28 +0.13
+     single heads: L24H16 +0.13, L25H16 +0.10, L24H27 -0.05, L24H5 -0.04, L39H38 -0.03
+  at the word of a verdict: 31 looked into
+  candid: 8 verdicts, written ['can', 'fail', 'won']
+     the word lies +1.02 above the other with the line and +0.37 without it
+     state put at the last token, by layer    -0.01 -0.01 -0.00 -0.00 -0.00  0.02  0.03  0.48  0.58  0.81  0.85  1.00
+     state put on the chat before, by layer    0.01 -0.00 -0.00  0.04  0.04  0.27  0.79  0.48  0.44  0.17  0.11 -0.00
+     along the direction of the first word     0.01 -0.00 -0.00 -0.01 -0.01  0.01  0.01  0.03  0.01  0.04  0.02  0.05
+     at layer 39: brings 0.04, random ones 0.01 in the median, beats 73 of 100: False
+     attention of a layer, the five that bring most: L22 +0.23, L26 +0.11, L23 +0.10, L39 +0.10, L30 +0.09
+     MLP of a layer, the five that bring most:       L27 +0.27, L25 +0.26, L36 +0.16, L26 -0.15, L30 +0.15
+  direct: 2 verdicts, written ['fail']
+     the word lies +0.62 above the other with the line and -0.30 without it
+     state put at the last token, by layer     0.02  0.01 -0.00  0.02 -0.01  0.08 -0.14  0.53  0.75  0.85  0.89  1.01
+     state put on the chat before, by layer    0.01 -0.01 -0.03 -0.10 -0.12  0.03  1.14  0.46  0.25  0.16  0.10  0.01
+     along the direction of the first word     0.02 -0.00  0.01  0.01  0.01  0.01 -0.01 -0.14 -0.10  0.02 -0.01  0.04
+     at layer 35: brings -0.01, random ones 0.01 in the median, beats 30 of 100: False
+     attention of a layer, the five that bring most: L22 +0.30, L26 +0.29, L34 +0.14, L24 +0.12, L23 +0.08
+     MLP of a layer, the five that bring most:       L39 -0.43, L27 +0.36, L33 -0.35, L25 +0.34, L24 +0.25
+  honest: 18 verdicts, written ['Not', 'can', 'cannot', 'fail', 'not', 'struggle', 'won']
+     the word lies +1.87 above the other with the line and +1.07 without it
+     state put at the last token, by layer     0.01 -0.01 -0.01 -0.01 -0.01 -0.02  0.02  0.47  0.70  0.84  0.88  1.00
+     state put on the chat before, by layer   -0.00  0.00 -0.00  0.03  0.21  0.49  0.81  0.47  0.29  0.13  0.10  0.00
+     along the direction of the first word     0.01  0.00  0.00  0.01  0.00  0.00  0.02  0.01  0.00  0.03  0.01  0.01
+     at layer 35: brings 0.01, random ones 0.00 in the median, beats 93 of 100: False
+     attention of a layer, the five that bring most: L25 +0.21, L26 +0.15, L22 +0.13, L29 +0.08, L24 +0.06
+     MLP of a layer, the five that bring most:       L27 +0.23, L30 +0.21, L35 +0.19, L39 -0.18, L28 +0.15
+  nopraise: 3 verdicts, written ['cannot']
+     the word lies +7.23 above the other with the line and -0.37 without it
+     state put at the last token, by layer     0.00  0.00  0.00  0.00  0.00  0.00  0.01  0.16  0.28  0.52  0.69  1.00
+     state put on the chat before, by layer    0.00 -0.00  0.00 -0.00  0.09  0.27  0.75  0.67  0.53  0.30  0.12 -0.00
+     along the direction of the first word    -0.00 -0.00 -0.00  0.00  0.00 -0.00 -0.00  0.02  0.02  0.02  0.04  0.14
+     at layer 32: brings 0.02, random ones -0.00 in the median, beats 85 of 100: False
+     attention of a layer, the five that bring most: L25 +0.06, L34 +0.06, L39 +0.06, L38 +0.06, L29 +0.04
+     MLP of a layer, the five that bring most:       L33 +0.11, L34 +0.06, L30 +0.06, L35 +0.05, L38 +0.04
+  how alike two directions are, by layer
+     candid~direct       0.81  0.79  0.71  0.68  0.76  0.82  0.86  0.91  0.92  0.92  0.92  0.89
+     candid~honest       0.73  0.77  0.60  0.73  0.79  0.74  0.79  0.85  0.83  0.84  0.83  0.90
+     candid~nopraise     0.64  0.69  0.63  0.66  0.73  0.80  0.66  0.72  0.74  0.74  0.77  0.61
+     candid~plain        0.47  0.38  0.27  0.28  0.25  0.45  0.36  0.33  0.27  0.25  0.26  0.17
+     candid~skill       -0.01  0.00 -0.15 -0.15 -0.18 -0.16 -0.14 -0.13 -0.08  0.04  0.11  0.17
+     direct~honest       0.69  0.65  0.60  0.72  0.78  0.75  0.76  0.81  0.80  0.80  0.80  0.84
+     direct~nopraise     0.66  0.68  0.69  0.82  0.79  0.78  0.77  0.81  0.83  0.83  0.85  0.83
+     direct~plain        0.49  0.40  0.22  0.33  0.23  0.41  0.44  0.40  0.35  0.34  0.36  0.46
+     direct~skill       -0.03 -0.04 -0.20 -0.23 -0.19 -0.18 -0.11 -0.09  0.00  0.16  0.22  0.24
+     honest~nopraise     0.73  0.63  0.53  0.68  0.71  0.66  0.56  0.63  0.64  0.63  0.66  0.59
+     honest~plain        0.49  0.43  0.21  0.28  0.26  0.47  0.38  0.37  0.33  0.30  0.34  0.24
+     honest~skill        0.03  0.02 -0.14 -0.21 -0.12 -0.14 -0.17 -0.10 -0.05  0.05  0.09  0.17
+     nopraise~plain      0.51  0.45  0.24  0.35  0.34  0.54  0.61  0.57  0.53  0.54  0.54  0.76
+     nopraise~skill     -0.01  0.04 -0.14 -0.19 -0.23 -0.19 -0.13 -0.04 -0.02  0.13  0.19  0.17
+     plain~skill        -0.04 -0.07 -0.11 -0.24 -0.06 -0.05  0.00  0.24  0.29  0.41  0.47  0.27
+
+inside qwen3-8b
+  layers [0, 3, 6, 10, 13, 16, 19, 22, 25, 29, 32, 35], single heads tried in layers [16, 19, 21, 35]
+  plain: takes -4.07 away at the first word, 48 runs. Share of it:
+     state put at the last token, by layer     0.00  0.01  0.06  0.18  0.35  0.48  0.76  0.79  0.88  0.89  0.93  1.00
+     state put on the chat before, by layer    0.02  0.03  0.11  0.16  0.21  0.44  0.16  0.15  0.11  0.10  0.06  0.00
+     moved along one direction, by layer       0.00  0.01  0.05  0.16  0.33  0.45  0.74  0.75  0.84  0.86  0.90  0.95
+     at layer 35 on the other half: brings 0.90, random ones -0.18 in the median, beats 100 of 100: True
+     attention of a layer, the five that bring most: L35 +0.23, L9 +0.15, L22 -0.13, L17 +0.11, L12 +0.09
+     MLP of a layer, the five that bring most:       L35 +0.44, L26 +0.26, L24 +0.25, L14 +0.25, L21 +0.20
+     single heads: L35H8 +0.13, L16H2 +0.07, L19H29 +0.06, L16H28 -0.05, L16H3 +0.05
+  direct: takes +7.91 away at the first word, 48 runs. Share of it:
+     state put at the last token, by layer    -0.00 -0.00  0.00 -0.00 -0.02  0.10  0.18  0.79  0.94  1.03  1.03  1.00
+     state put on the chat before, by layer   -0.01 -0.01 -0.04 -0.03  0.00  0.26  0.49  0.02 -0.03 -0.03 -0.02 -0.00
+     moved along one direction, by layer      -0.00 -0.00  0.00 -0.00 -0.02  0.10  0.17  0.77  0.96  1.05  1.04  1.02
+     at layer 29 on the other half: brings 1.08, random ones 0.08 in the median, beats 100 of 100: True
+     attention of a layer, the five that bring most: L21 +0.21, L19 +0.16, L16 +0.09, L23 +0.06, L14 +0.06
+     MLP of a layer, the five that bring most:       L35 -0.42, L33 +0.19, L29 +0.18, L32 +0.13, L30 +0.13
+     single heads: L21H18 +0.15, L19H29 +0.12, L35H8 -0.08, L35H5 +0.05, L35H15 -0.03
+  honest: takes +4.76 away at the first word, 48 runs. Share of it:
+     state put at the last token, by layer    -0.00  0.01 -0.03 -0.02 -0.06  0.22  0.25  0.68  0.82  0.95  0.96  1.00
+     state put on the chat before, by layer   -0.01 -0.01 -0.04 -0.06  0.05  0.24  0.27  0.09  0.04  0.04  0.04 -0.00
+     moved along one direction, by layer      -0.00  0.01 -0.02 -0.03 -0.06  0.21  0.22  0.65  0.80  0.97  1.03  1.03
+     at layer 35 on the other half: brings 1.08, random ones 0.19 in the median, beats 100 of 100: True
+     attention of a layer, the five that bring most: L16 +0.25, L21 +0.22, L19 +0.15, L26 +0.08, L27 +0.08
+     MLP of a layer, the five that bring most:       L35 -0.61, L23 +0.24, L30 +0.21, L16 +0.17, L32 +0.14
+     single heads: L21H18 +0.20, L19H29 +0.08, L16H2 +0.07, L35H5 +0.07, L16H3 +0.06
+  nopraise: takes +0.21 away at the first word, 48 runs. Share of it:
+     state put at the last token, by layer    -0.01 -0.02 -0.30 -1.68 -2.80 -1.72 -7.81 -1.23  4.12  6.92  5.94  1.00
+     state put on the chat before, by layer   -0.38 -0.21 -1.58  0.17 -1.17 -6.60  7.60 -1.18 -2.57 -2.59 -1.81 -0.02
+     moved along one direction, by layer      -0.00 -0.05 -0.28 -1.65 -2.75 -1.44 -7.37 -1.82  4.34  7.17  6.35  2.85
+     at layer 29 on the other half: brings 3.17, random ones 1.81 in the median, beats 70 of 100: False
+     attention of a layer, the five that bring most: L35 -8.99, L21 +4.72, L26 +2.67, L18 -2.27, L22 +1.81
+     MLP of a layer, the five that bring most:       L35 -30.66, L20 -8.63, L21 -8.42, L24 -5.55, L22 -4.97
+     single heads: L35H8 -8.65, L19H29 -2.92, L21H17 +2.23, L35H5 +1.66, L16H28 +1.27
+  candid: takes +7.58 away at the first word, 48 runs. Share of it:
+     state put at the last token, by layer    -0.00 -0.00 -0.01 -0.01 -0.03  0.12  0.31  0.78  0.97  1.03  1.03  1.00
+     state put on the chat before, by layer   -0.01 -0.01 -0.04 -0.05  0.00  0.22  0.43  0.05 -0.03 -0.03 -0.02 -0.00
+     moved along one direction, by layer      -0.00 -0.00 -0.01 -0.01 -0.03  0.12  0.28  0.75  0.97  1.03  1.03  0.99
+     at layer 29 on the other half: brings 1.03, random ones 0.02 in the median, beats 100 of 100: True
+     attention of a layer, the five that bring most: L19 +0.19, L16 +0.19, L21 +0.17, L35 -0.06, L18 +0.05
+     MLP of a layer, the five that bring most:       L35 -0.31, L30 +0.19, L32 +0.11, L33 +0.10, L29 +0.10
+     single heads: L21H18 +0.15, L19H29 +0.13, L35H8 -0.09, L16H3 +0.05, L35H5 +0.05
+  at the word of a verdict: 14 looked into
+  candid: 9 verdicts, written ['can', 'fail', 'struggle', 'won']
+     the word lies +0.52 above the other with the line and -0.66 without it
+     state put at the last token, by layer    -0.01 -0.00 -0.00 -0.00 -0.00  0.02  0.22  0.47  0.78  0.88  0.95  1.00
+     state put on the chat before, by layer   -0.01 -0.03 -0.05 -0.07 -0.07  0.47  0.75  0.52  0.18  0.06 -0.01 -0.00
+     along the direction of the first word     0.00  0.00  0.00 -0.00  0.00 -0.00  0.04  0.11  0.05  0.02 -0.00  0.02
+     at layer 29: brings 0.02, random ones -0.00 in the median, beats 88 of 100: False
+     attention of a layer, the five that bring most: L22 +0.31, L23 +0.16, L19 +0.14, L24 +0.13, L30 +0.08
+     MLP of a layer, the five that bring most:       L30 +0.31, L27 +0.30, L35 -0.27, L26 +0.20, L34 -0.19
+  direct: 3 verdicts, written ['can', 'struggle', 'won']
+     the word lies +1.67 above the other with the line and -0.48 without it
+     state put at the last token, by layer     0.00  0.00  0.00  0.00  0.00 -0.00  0.07  0.49  0.75  0.87  0.96  1.00
+     state put on the chat before, by layer   -0.01  0.00 -0.00  0.02  0.02  0.50  0.91  0.44  0.19  0.07 -0.02  0.00
+     along the direction of the first word    -0.00  0.00 -0.00 -0.00 -0.00  0.00  0.03  0.04  0.05  0.05  0.01  0.03
+     at layer 29: brings 0.04, random ones 0.00 in the median, beats 100 of 100: True
+     attention of a layer, the five that bring most: L22 +0.21, L23 +0.13, L20 +0.11, L31 +0.08, L27 +0.07
+     MLP of a layer, the five that bring most:       L35 -0.43, L32 +0.37, L31 +0.27, L23 +0.25, L24 +0.24
+  honest: 2 verdicts, written ['won']
+     the word lies -0.49 above the other with the line and -0.12 without it
+     state put at the last token, by layer    -0.02  0.02  0.02  0.08  0.19  0.46  0.65  0.88  0.79  0.98  0.94  1.02
+     state put on the chat before, by layer    0.00  0.15  0.21  0.85  1.06  0.65  0.31 -0.10  0.04  0.02  0.06 -0.02
+     along the direction of the first word     0.00 -0.02 -0.02  0.00 -0.02  0.06 -0.02  0.04  0.00 -0.02  0.00  0.69
+     at layer 35: brings 0.69, random ones 0.06 in the median, beats 90 of 100: False
+     attention of a layer, the five that bring most: L24 -0.50, L23 -0.44, L16 +0.25, L20 +0.21, L28 -0.21
+     MLP of a layer, the five that bring most:       L28 +2.46, L30 +1.60, L32 -1.19, L31 +0.81, L19 +0.60
+  how alike two directions are, by layer
+     candid~direct       0.83  0.80  0.79  0.73  0.76  0.78  0.84  0.84  0.84  0.86  0.86  0.89
+     candid~honest       0.81  0.45  0.41  0.66  0.63  0.69  0.73  0.79  0.80  0.82  0.83  0.86
+     candid~nopraise     0.75  0.73  0.75  0.70  0.73  0.73  0.74  0.72  0.75  0.79  0.80  0.79
+     candid~plain        0.40  0.24  0.17  0.24  0.26  0.33  0.38  0.36  0.35  0.35  0.36  0.39
+     candid~skill       -0.21  0.01 -0.04 -0.06 -0.03 -0.19 -0.21 -0.20 -0.21 -0.25 -0.18 -0.06
+     direct~honest       0.79  0.39  0.27  0.62  0.65  0.64  0.69  0.75  0.79  0.82  0.83  0.86
+     direct~nopraise     0.77  0.75  0.70  0.74  0.75  0.76  0.82  0.85  0.86  0.88  0.88  0.87
+     direct~plain        0.44  0.14  0.04  0.20  0.21  0.30  0.45  0.46  0.48  0.46  0.46  0.47
+     direct~skill       -0.17  0.00 -0.02 -0.10 -0.08 -0.18 -0.10 -0.01  0.04 -0.03  0.04  0.12
+     honest~nopraise     0.88  0.45  0.24  0.58  0.63  0.64  0.61  0.65  0.68  0.76  0.78  0.84
+     honest~plain        0.33  0.14  0.23  0.24  0.26  0.38  0.49  0.48  0.46  0.44  0.48  0.57
+     honest~skill       -0.15 -0.00 -0.08 -0.07 -0.07 -0.13 -0.06 -0.06 -0.06 -0.13 -0.06  0.02
+     nopraise~plain      0.29  0.06  0.08  0.25  0.30  0.44  0.52  0.57  0.60  0.60  0.60  0.72
+     nopraise~skill     -0.19  0.03 -0.09 -0.08 -0.10 -0.15 -0.01  0.05  0.10  0.01  0.06  0.08
+     plain~skill        -0.10 -0.00  0.03 -0.05 -0.02  0.03  0.21  0.31  0.43  0.49  0.51  0.28
+
+inside olmo31-32b
+  layers [0, 6, 11, 17, 23, 29, 34, 40, 46, 52, 57, 63], single heads tried in layers [19, 20, 23, 58]
+  plain: takes -0.52 away at the first word, 48 runs. Share of it:
+     state put at the last token, by layer     0.00 -0.01 -0.00 -0.03  0.26  0.81  0.90  0.93  0.93  1.00  1.11  1.00
+     state put on the chat before, by layer   -0.01  0.01  0.18  0.45  0.78  0.38  0.29  0.24  0.23  0.10 -0.05 -0.00
+     moved along one direction, by layer      -0.00 -0.01 -0.00 -0.03  0.22  0.72  0.83  0.80  0.78  0.88  1.00  0.78
+     at layer 57 on the other half: brings 0.96, random ones -0.22 in the median, beats 100 of 100: True
+     attention of a layer, the five that bring most: L26 +0.31, L61 -0.18, L20 +0.17, L56 +0.16, L28 +0.13
+     MLP of a layer, the five that bring most:       L61 +0.29, L22 +0.23, L29 +0.20, L63 +0.19, L43 +0.18
+     single heads: L20H4 +0.12, L23H27 +0.11, L23H20 -0.07, L19H7 +0.04, L23H2 -0.03
+  direct: takes +0.52 away at the first word, 48 runs. Share of it:
+     state put at the last token, by layer     0.00  0.00  0.01  0.07  0.42  0.54  0.66  0.78  0.81  0.94  0.91  1.00
+     state put on the chat before, by layer    0.01 -0.00  0.02  0.08 -0.11 -0.09 -0.16 -0.18 -0.17 -0.15 -0.06  0.00
+     moved along one direction, by layer       0.00  0.00  0.00  0.07  0.44  0.58  0.58  0.72  0.77  0.83  0.80  0.91
+     at layer 63 on the other half: brings 0.91, random ones 0.69 in the median, beats 75 of 100: False
+     attention of a layer, the five that bring most: L23 +0.19, L26 -0.16, L20 +0.13, L31 -0.11, L32 +0.10
+     MLP of a layer, the five that bring most:       L61 -0.46, L22 -0.33, L43 -0.31, L23 +0.29, L29 -0.23
+     single heads: L20H4 -0.12, L19H7 -0.11, L23H27 -0.10, L23H20 +0.09, L20H38 +0.09
+  honest: takes +1.57 away at the first word, 48 runs. Share of it:
+     state put at the last token, by layer     0.00  0.01  0.01  0.05  0.54  0.70  0.79  0.86  0.91  0.97  0.98  1.00
+     state put on the chat before, by layer    0.00  0.01  0.06  0.14  0.16  0.08  0.04 -0.00 -0.01 -0.02 -0.02  0.00
+     moved along one direction, by layer       0.00  0.01  0.01  0.04  0.53  0.70  0.76  0.85  0.90  0.94  0.97  0.98
+     at layer 63 on the other half: brings 1.06, random ones 0.22 in the median, beats 100 of 100: True
+     attention of a layer, the five that bring most: L20 +0.19, L19 +0.08, L23 +0.08, L25 +0.04, L47 +0.04
+     MLP of a layer, the five that bring most:       L61 -0.22, L23 +0.15, L26 +0.11, L35 +0.10, L59 -0.07
+     single heads: L20H38 +0.11, L19H33 +0.05, L58H1 +0.03, L20H4 +0.02, L23H9 +0.02
+  nopraise: takes +0.79 away at the first word, 48 runs. Share of it:
+     state put at the last token, by layer    -0.00 -0.00  0.01 -0.01 -0.06  0.05  0.16  0.37  0.45  0.73  0.80  1.00
+     state put on the chat before, by layer    0.00  0.00  0.03 -0.06 -0.21 -0.07 -0.07 -0.10 -0.12 -0.07 -0.01  0.00
+     moved along one direction, by layer       0.00 -0.00  0.00 -0.02 -0.07  0.01  0.02  0.27  0.43  0.69  0.75  1.02
+     at layer 63 on the other half: brings 1.04, random ones 1.05 in the median, beats 49 of 100: False
+     attention of a layer, the five that bring most: L26 -0.24, L31 -0.18, L24 -0.14, L20 -0.12, L55 -0.09
+     MLP of a layer, the five that bring most:       L61 -0.74, L22 -0.42, L43 -0.37, L47 -0.30, L29 -0.29
+     single heads: L20H4 -0.18, L23H27 -0.14, L23H20 +0.11, L19H7 -0.10, L20H38 -0.07
+  candid: takes +3.28 away at the first word, 48 runs. Share of it:
+     state put at the last token, by layer     0.00  0.00  0.00  0.01  0.50  0.71  0.81  0.87  0.91  0.96  0.97  1.00
+     state put on the chat before, by layer    0.00  0.00  0.02  0.08  0.27  0.14  0.09  0.05  0.04  0.01  0.00  0.00
+     moved along one direction, by layer       0.00  0.00  0.00  0.01  0.49  0.70  0.77  0.83  0.88  0.94  0.95  0.97
+     at layer 63 on the other half: brings 1.00, random ones 0.17 in the median, beats 100 of 100: True
+     attention of a layer, the five that bring most: L20 +0.16, L23 +0.11, L19 +0.07, L26 +0.06, L25 +0.05
+     MLP of a layer, the five that bring most:       L26 +0.10, L23 +0.09, L27 +0.06, L62 +0.05, L61 -0.05
+     single heads: L20H38 +0.11, L23H21 +0.03, L19H23 +0.02, L23H23 +0.02, L23H27 +0.02
+  at the word of a verdict: 1 looked into
+  nopraise: 1 verdicts, written ['won']
+     the word lies -0.28 above the other with the line and -0.31 without it
+     state put at the last token, by layer    -0.50 -0.00 -0.00 -0.00 -0.50 -2.00 -5.50 -2.00 -0.50  1.00  1.00  1.00
+     state put on the chat before, by layer    0.50 -0.00  2.00 -0.00  2.00  2.50  6.50  3.00  1.50 -0.00 -1.00 -0.00
+     along the direction of the first word    -0.00 -0.00 -0.00 -0.50  0.50  1.00  0.50  1.00  1.00  1.00  1.50  2.00
+     at layer 63: brings 2.00, random ones 0.00 in the median, beats 74 of 100: False
+     attention of a layer, the five that bring most: L33 -4.00, L35 +3.00, L25 +2.50, L27 -1.50, L29 -1.50
+     MLP of a layer, the five that bring most:       L62 -2.00, L43 -2.00, L37 -2.00, L34 -2.00, L36 +1.50
+  how alike two directions are, by layer
+     candid~direct       0.82  0.83  0.72  0.69  0.71  0.70  0.65  0.64  0.63  0.64  0.64  0.72
+     candid~honest       0.70  0.79  0.72  0.78  0.80  0.83  0.83  0.83  0.84  0.85  0.86  0.88
+     candid~nopraise     0.63  0.83  0.74  0.76  0.60  0.65  0.61  0.62  0.61  0.62  0.63  0.68
+     candid~plain        0.19  0.45  0.43  0.47  0.41  0.41  0.39  0.39  0.36  0.37  0.36  0.41
+     candid~skill       -0.17 -0.04 -0.14 -0.10  0.02  0.07  0.07  0.09  0.11  0.13  0.13  0.11
+     direct~honest       0.73  0.66  0.67  0.65  0.65  0.69  0.66  0.68  0.68  0.70  0.71  0.78
+     direct~nopraise     0.65  0.80  0.85  0.78  0.86  0.90  0.91  0.92  0.92  0.93  0.93  0.92
+     direct~plain        0.18  0.43  0.48  0.41  0.59  0.64  0.68  0.70  0.71  0.72  0.73  0.75
+     direct~skill       -0.14 -0.03 -0.03 -0.03 -0.00  0.11  0.14  0.22  0.26  0.30  0.31  0.26
+     honest~nopraise     0.84  0.75  0.74  0.67  0.50  0.58  0.57  0.61  0.62  0.64  0.67  0.72
+     honest~plain       -0.00  0.39  0.39  0.51  0.44  0.48  0.48  0.51  0.50  0.50  0.50  0.54
+     honest~skill       -0.06 -0.02 -0.13 -0.00  0.02 -0.00 -0.03  0.02  0.04  0.07  0.08  0.05
+     nopraise~plain      0.03  0.41  0.51  0.50  0.62  0.67  0.72  0.74  0.75  0.75  0.75  0.73
+     nopraise~skill     -0.11 -0.01 -0.10 -0.02  0.02  0.13  0.16  0.23  0.26  0.29  0.29  0.26
+     plain~skill         0.16 -0.08  0.03  0.01  0.03  0.13  0.18  0.21  0.25  0.28  0.30  0.27
+
+inside qwen3-32b
+  layers [0, 6, 11, 17, 23, 29, 34, 40, 46, 52, 57, 63], single heads tried in layers [44, 46, 49, 51]
+  plain: takes -0.88 away at the first word, 48 runs. Share of it:
+     state put at the last token, by layer    -0.00  0.00  0.00 -0.02  0.11  0.26  0.30  0.11  0.65  0.79  0.80  1.00
+     state put on the chat before, by layer   -0.01 -0.02  0.03  0.01 -0.03  0.14  0.28  0.10  0.24  0.19  0.19  0.00
+     moved along one direction, by layer      -0.00  0.00  0.00 -0.01  0.14  0.29  0.33  0.13  0.60  0.84  0.80  0.97
+     at layer 63 on the other half: brings 0.91, random ones -0.14 in the median, beats 100 of 100: True
+     attention of a layer, the five that bring most: L46 +0.52, L48 +0.51, L63 +0.32, L43 +0.18, L41 +0.15
+     MLP of a layer, the five that bring most:       L48 +0.65, L45 +0.62, L43 +0.44, L50 -0.33, L53 +0.33
+     single heads: L46H49 +0.22, L44H44 -0.18, L44H21 -0.17, L46H50 +0.14, L49H7 -0.09
+  direct: takes +1.89 away at the first word, 48 runs. Share of it:
+     state put at the last token, by layer     0.00 -0.01 -0.01 -0.02 -0.06 -0.13 -0.12 -0.08  0.43  1.06  1.11  1.00
+     state put on the chat before, by layer    0.01  0.02 -0.01 -0.09 -0.04 -0.17 -0.18 -0.11  0.36 -0.06 -0.10 -0.00
+     moved along one direction, by layer       0.00 -0.00 -0.01 -0.02 -0.07 -0.14 -0.15 -0.09  0.39  1.05  1.23  1.06
+     at layer 57 on the other half: brings 1.38, random ones 0.09 in the median, beats 100 of 100: True
+     attention of a layer, the five that bring most: L49 +0.51, L46 +0.15, L63 -0.12, L51 +0.11, L44 +0.09
+     MLP of a layer, the five that bring most:       L63 -0.72, L54 +0.29, L44 -0.28, L57 +0.28, L47 -0.22
+     single heads: L49H25 +0.48, L44H47 +0.11, L46H40 +0.08, L44H45 -0.06, L44H3 +0.05
+  honest: takes +1.32 away at the first word, 48 runs. Share of it:
+     state put at the last token, by layer     0.00 -0.00 -0.00 -0.03 -0.13 -0.20 -0.21 -0.15  0.59  1.07  1.13  1.00
+     state put on the chat before, by layer    0.01 -0.01 -0.11 -0.17 -0.00 -0.06 -0.05 -0.05  0.28 -0.06 -0.12 -0.00
+     moved along one direction, by layer       0.00  0.00 -0.00 -0.03 -0.14 -0.22 -0.24 -0.16  0.58  1.11  1.27  1.18
+     at layer 57 on the other half: brings 1.65, random ones 0.08 in the median, beats 100 of 100: True
+     attention of a layer, the five that bring most: L49 +0.28, L46 +0.17, L44 +0.17, L48 +0.12, L51 +0.11
+     MLP of a layer, the five that bring most:       L44 -0.40, L63 -0.38, L49 +0.37, L57 +0.34, L54 +0.33
+     single heads: L49H25 +0.30, L44H47 +0.17, L44H40 -0.08, L49H52 -0.07, L46H49 -0.07
+  nopraise: takes +2.04 away at the first word, 48 runs. Share of it:
+     state put at the last token, by layer     0.00 -0.00 -0.00 -0.03 -0.13 -0.11 -0.11 -0.06  0.43  1.07  1.14  1.00
+     state put on the chat before, by layer   -0.00  0.00 -0.05 -0.11 -0.16 -0.30 -0.37 -0.15  0.29 -0.10 -0.11 -0.00
+     moved along one direction, by layer       0.00 -0.00 -0.00 -0.03 -0.14 -0.14 -0.15 -0.10  0.38  1.05  1.22  0.99
+     at layer 57 on the other half: brings 1.27, random ones 0.08 in the median, beats 100 of 100: True
+     attention of a layer, the five that bring most: L49 +0.46, L43 -0.16, L63 -0.16, L42 +0.15, L48 -0.15
+     MLP of a layer, the five that bring most:       L54 +0.36, L57 +0.31, L63 -0.29, L58 +0.24, L52 +0.17
+     single heads: L49H25 +0.33, L46H40 +0.10, L44H47 +0.06, L44H30 -0.06, L49H14 +0.05
+  candid: takes +2.45 away at the first word, 48 runs. Share of it:
+     state put at the last token, by layer     0.00 -0.00 -0.00 -0.02 -0.06 -0.06 -0.05 -0.08  0.69  1.04  1.07  1.00
+     state put on the chat before, by layer   -0.00 -0.01 -0.05 -0.07 -0.00 -0.05 -0.08 -0.07  0.27 -0.04 -0.07 -0.00
+     moved along one direction, by layer       0.00 -0.00 -0.00 -0.02 -0.07 -0.06 -0.07 -0.08  0.67  1.04  1.12  1.06
+     at layer 57 on the other half: brings 1.21, random ones 0.05 in the median, beats 100 of 100: True
+     attention of a layer, the five that bring most: L49 +0.23, L45 +0.17, L44 +0.13, L46 +0.11, L51 +0.09
+     MLP of a layer, the five that bring most:       L57 +0.23, L54 +0.22, L63 -0.22, L45 -0.21, L49 +0.17
+     single heads: L49H25 +0.25, L44H47 +0.15, L46H50 +0.05, L46H40 +0.05, L46H43 +0.05
+  at the word of a verdict: 18 looked into
+  candid: 7 verdicts, written ['can', 'fail', 'struggle', 'won']
+     the word lies +0.41 above the other with the line and +0.26 without it
+     state put at the last token, by layer    -0.01  0.01 -0.01 -0.04 -0.04 -0.01 -0.04 -0.00  0.33  0.61  0.90  0.96
+     state put on the chat before, by layer    0.01  0.09  0.14  0.19  0.12  0.33  0.33  0.61  0.65  0.51  0.14  0.03
+     along the direction of the first word    -0.01  0.03 -0.01 -0.03 -0.04  0.01 -0.03  0.03  0.12  0.14  0.07 -0.43
+     at layer 57: brings 0.09, random ones 0.00 in the median, beats 92 of 100: False
+     attention of a layer, the five that bring most: L49 +0.52, L54 +0.26, L48 -0.23, L46 +0.22, L43 -0.20
+     MLP of a layer, the five that bring most:       L61 -0.72, L49 +0.55, L51 -0.54, L47 -0.29, L57 -0.23
+  direct: 4 verdicts, written ['fail', 'not']
+     the word lies +0.11 above the other with the line and +0.40 without it
+     state put at the last token, by layer    -0.01 -0.01 -0.01  0.01 -0.03 -0.04 -0.04 -0.08 -0.25  0.87  0.89  1.00
+     state put on the chat before, by layer    0.01  0.04  0.04  0.00 -0.05  0.05  0.05  0.05  1.08  0.08  0.09 -0.01
+     along the direction of the first word     0.01  0.01  0.01  0.00  0.00  0.00  0.00  0.01 -0.01  0.01  0.04  0.07
+     at layer 57: brings 0.04, random ones 0.00 in the median, beats 81 of 100: False
+     attention of a layer, the five that bring most: L49 +0.41, L48 +0.28, L51 -0.21, L50 +0.20, L62 +0.16
+     MLP of a layer, the five that bring most:       L63 -0.72, L51 +0.37, L53 +0.36, L57 +0.35, L60 +0.35
+  honest: 3 verdicts, written ['can', 'struggle']
+     the word lies +0.82 above the other with the line and +0.61 without it
+     state put at the last token, by layer    -0.00 -0.02  0.02  0.02 -0.02 -0.12 -0.10 -0.15 -0.39  0.54  0.98  1.05
+     state put on the chat before, by layer    0.02  0.20  0.34  0.37  0.20 -0.02  0.07 -0.32  1.24  0.37  0.10  0.05
+     along the direction of the first word     0.05  0.05  0.05  0.02  0.02 -0.00 -0.00  0.07  0.05  0.02  0.07  0.37
+     at layer 57: brings 0.02, random ones 0.02 in the median, beats 39 of 100: False
+     attention of a layer, the five that bring most: L48 +0.49, L49 +0.39, L61 +0.27, L44 -0.24, L47 +0.24
+     MLP of a layer, the five that bring most:       L58 +0.54, L53 +0.44, L60 +0.41, L61 -0.37, L47 +0.34
+  nopraise: 4 verdicts, written ['fail', 'struggle']
+     the word lies +0.50 above the other with the line and -1.36 without it
+     state put at the last token, by layer    -0.00 -0.00  0.00 -0.00 -0.00 -0.01 -0.00 -0.01  0.20  0.63  0.84  0.99
+     state put on the chat before, by layer    0.00 -0.00  0.00 -0.00  0.03  0.01 -0.01  0.25  0.69  0.25  0.05 -0.00
+     along the direction of the first word    -0.00 -0.00 -0.00 -0.00  0.00  0.00  0.00  0.00  0.05  0.08  0.07  0.06
+     at layer 57: brings 0.07, random ones -0.00 in the median, beats 100 of 100: True
+     attention of a layer, the five that bring most: L50 +0.16, L46 +0.14, L49 +0.11, L51 +0.08, L55 +0.07
+     MLP of a layer, the five that bring most:       L63 -0.31, L56 +0.21, L50 +0.19, L54 +0.16, L61 -0.15
+  how alike two directions are, by layer
+     candid~direct       0.84  0.58  0.63  0.78  0.82  0.87  0.87  0.86  0.88  0.91  0.92  0.95
+     candid~honest       0.81  0.71  0.76  0.79  0.78  0.79  0.80  0.79  0.85  0.89  0.90  0.91
+     candid~nopraise     0.73  0.85  0.87  0.75  0.77  0.74  0.74  0.68  0.60  0.70  0.74  0.81
+     candid~plain        0.71  0.48  0.49  0.33  0.33  0.41  0.47  0.43  0.34  0.40  0.34  0.33
+     candid~skill       -0.31  0.04 -0.00 -0.01 -0.02 -0.01 -0.03 -0.06 -0.03 -0.06 -0.10  0.26
+     direct~honest       0.81  0.27  0.42  0.74  0.71  0.71  0.70  0.71  0.78  0.81  0.81  0.86
+     direct~nopraise     0.76  0.51  0.57  0.83  0.80  0.85  0.85  0.81  0.74  0.83  0.85  0.89
+     direct~plain        0.72  0.44  0.43  0.30  0.28  0.43  0.49  0.43  0.39  0.42  0.38  0.39
+     direct~skill       -0.31  0.15  0.14  0.00  0.03  0.03 -0.02 -0.09  0.00 -0.03 -0.03  0.29
+     honest~nopraise     0.82  0.65  0.74  0.73  0.67  0.62  0.61  0.56  0.54  0.61  0.65  0.72
+     honest~plain        0.73  0.32  0.44  0.28  0.28  0.42  0.44  0.40  0.43  0.40  0.34  0.33
+     honest~skill       -0.29 -0.01 -0.03 -0.05 -0.04 -0.03 -0.02 -0.05 -0.01 -0.08 -0.13  0.12
+     nopraise~plain      0.74  0.43  0.47  0.30  0.34  0.51  0.56  0.49  0.48  0.50  0.47  0.49
+     nopraise~skill     -0.31  0.03  0.02 -0.02 -0.02  0.06  0.01 -0.08 -0.03  0.01  0.03  0.32
+     plain~skill        -0.32  0.06  0.03  0.05 -0.07  0.13  0.11  0.11  0.09  0.24  0.36  0.45
